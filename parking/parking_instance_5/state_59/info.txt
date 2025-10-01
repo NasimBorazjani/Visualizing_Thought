@@ -1,0 +1,8 @@
+Parent State ID: 27
+State Depth: 3
+Action Taken: (move-curb-to-curb car4 curb_0 curb_4)
+Action Reasoning: To bring car4 to curb4, we need to free curb0. Move car4 from curb0 to curb4 using move-curb-to-curb.
+State Description: Curb_0: Empty.  Curb_1: Contains car2, clear.  Curb_2: Contains car3, clear.  Curb_3: Contains car5, with car0 double parked behind, car0 is clear.  Curb_4: Contains car4, clear.  Car4: Inside curb_4, parked, clear.  Car0: Behind car5 in curb_3, double parked, clear.  Car2: Inside curb_1, parked, clear.  Car1: Inside curb_4, parked, clear.  Car3: Inside curb_2, clear.  Car5: Inside curb_3, blocked.
+Action Path: ['(move-curb-to-car car0 curb_0 car5)', '(move-car-to-curb car1 car2 curb_4)', '(move-curb-to-curb car4 curb_0 curb_4)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: 

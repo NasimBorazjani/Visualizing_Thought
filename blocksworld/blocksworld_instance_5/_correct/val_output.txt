@@ -1,0 +1,55 @@
+Checking plan: <PATH_REMOVED>
+Plan to validate:
+
+Plan size: 4
+1:
+(unstack c b)
+ 
+2:
+(put-down c)
+ 
+3:
+(pick-up d)
+ 
+4:
+(stack d c)
+ 
+
+Plan Validation details
+-----------------------
+
+Checking next happening (time 1)
+Deleting (on c b)
+Deleting (clear c)
+Deleting (handempty)
+Adding (holding c)
+Adding (clear b)
+
+Checking next happening (time 2)
+Deleting (holding c)
+Adding (clear c)
+Adding (handempty)
+Adding (ontable c)
+
+Checking next happening (time 3)
+Deleting (clear d)
+Deleting (ontable d)
+Deleting (handempty)
+Adding (holding d)
+
+Checking next happening (time 4)
+Deleting (clear c)
+Deleting (holding d)
+Adding (handempty)
+Adding (clear d)
+Adding (on d c)
+Plan executed successfully - checking goal
+Plan valid
+Final value: 4 
+
+Successful plans:
+Value: 4
+ <PATH_REMOVED> 4 
+
+
+plan is valid!!

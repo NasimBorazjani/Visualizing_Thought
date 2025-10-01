@@ -1,0 +1,1 @@
+The hand is empty. Block 'a' is on the table. Block 'd' is on top of block 'a'. Block 'c' is on top of block 'd'. Block 'b' is on top of block 'c'. Block 'b' is clear, meaning there is no block on top of it.

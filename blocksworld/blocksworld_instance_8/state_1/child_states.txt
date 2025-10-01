@@ -1,0 +1,3 @@
+Current State ID: 1
+Current State Description: Block A is on the table and clear. Block B is on block C and clear. Block C is on the table and supports block B. Block D is held in the hand and is no longer on the table. The hand is holding block D.
+

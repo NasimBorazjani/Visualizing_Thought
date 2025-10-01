@@ -1,0 +1,11 @@
+Current State ID: 44
+Current State Description: - **fast0**: At floor 4 (n4), 0/2 passengers, ready to board waiting passengers p0 and p3.- **fast1**: At floor 0 (n0), 2/2 passengers. p2 remains on board reaching its destination. p5 reaches the destination and is ready to leave.- **slow0-0**: At floor 2 (n2), 0/1 passengers, available for nearby pickups.- **p0**: On floor 4 (n4), waiting for transport.- **p1**: On floor 1 (n1), at destination.- **p2**: On board fast1 at floor 0, at destination.- **p3**: On floor 4 (n4), waiting for transport.- **p4**: On floor 2 (n2), waiting for transport.- **p5**: On board fast1 at floor 0, at destination. - **p6**: On floor 2 (n2), at destination.
+
+Child State ID: 48
+Action Taken: (leave p5 fast1 n0 2 1)
+State Description: - **fast0**: At floor 4 (n4), 0/2 passengers, ready to board waiting passengers p0 and p3.- **fast1**: At floor 0 (n0), 1/2 passengers. p2 remains on board reaching its destination.- **slow0-0**: At floor 2 (n2), 0/1 passengers, available for nearby pickups.- **p0**: On floor 4 (n4), waiting for transport.- **p1**: On floor 1 (n1), at destination.- **p2**: On board fast1 at floor 0, at destination.- **p3**: On floor 4 (n4), waiting for transport.- **p4**: On floor 2 (n2), waiting for transport.- **p5**: On floor 0 (n0), at destination.- **p6**: On floor 2 (n2), at destination.
+
+Child State ID: 49
+Action Taken: (board p4 slow0-0 n2 0 1)
+State Description: - **fast0**: At floor 4, 0/2 passengers, ready to board waiting passengers p0 and p3.- **fast1**: At floor 0, 2/2 passengers with p2 and p5 onboard; p5 at destination.- **slow0-0**: Staying at floor 2 now holds passenger p4 on its way to floor 4.- **p0**: On floor 4, waiting for transport.- **p1**: On floor 1, at destination.- **p2**: On board fast1 at floor 0, at destination.- **p3**: On floor 4, waiting for transport.- **p4**: On board slow0-0 at floor 2, heading to floor 4.- **p5**: On board fast1 at floor 0, at destination.- **p6**: On floor 2, at destination.
+

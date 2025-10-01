@@ -1,0 +1,3 @@
+Current State ID: 9
+Current State Description: - Shot1: clean, empty, on the table.- Shot2: clean, empty, on the table.- Shot3: clean, empty, held by left hand.- Shaker1: contains ingredient2, not clean, at fill level l1, on the table.- Dispenser1: contains ingredient1.- Dispenser2: contains ingredient2.- Left hand: holding shot3.- Right hand: empty.- Cocktail1: defined by mixing ingredient2 (part1) and ingredient1 (part2).- Cocktail2: defined by mixing ingredient1 (part1) and ingredient2 (part2).
+

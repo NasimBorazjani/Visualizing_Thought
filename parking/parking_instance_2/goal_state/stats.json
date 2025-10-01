@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "solution_length": 6,
+  "total_time": 1352.8309299945831,
+  "average_time_per_depth": 225.47182166576385,
+  "max_depth_reached": 6,
+  "depth_times": {
+    "0": 219.62397742271423,
+    "1": 354.8986222743988,
+    "2": 184.05293583869934,
+    "3": 175.93099808692932,
+    "4": 253.27394676208496
+  },
+  "api_calls": 153,
+  "total_input_tokens": 538962,
+  "total_output_tokens": 58251,
+  "total_cost": 3.5685750000000014,
+  "timestamp": "2025-07-27T13:54:58.597945"
+}

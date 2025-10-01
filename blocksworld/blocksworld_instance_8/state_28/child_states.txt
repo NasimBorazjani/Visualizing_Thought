@@ -1,0 +1,3 @@
+Current State ID: 28
+Current State Description: Block A is in the hand and is not clear. Block B is clear and on block D, which is not clear. Block C is still on the table and clear. Block D remains on the table and is clear. The hand is holding block A.
+

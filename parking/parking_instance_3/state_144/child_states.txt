@@ -1,0 +1,3 @@
+Current State ID: 144
+Current State Description: Curb_0 contains car_0, clear. Curb_1 contains car_2, clear. Curb_2 contains car_3, clear. Curb_3 contains car_1, clear. Car_0 is parked and clear. Car_1 is parked and clear. Car_2 is parked and clear. Car_3 is parked and clear.
+

@@ -1,0 +1,8 @@
+Parent State ID: 20
+State Depth: 4
+Action Taken: (move-down-slow slow0-0 n3 n2)
+Action Reasoning: Move slow0-0 back down to floor 2 to drop off p4, as this is the closest action towards getting p4 to the goal state.
+State Description: - Fast elevator fast0 is at floor 0 with 0/2 passengers.- Fast elevator fast1 is at floor 5 with 0/2 passengers and passenger p2.- Slow elevator slow0-0 is at floor 2 with 1/1 passenger (p4 is on board).- Passenger p0 is on floor 4.- Passenger p1 is on floor 1.- Passenger p2 is on floor 5.- Passenger p3 is on floor 4.- Passenger p4 is on board slow0-0.- Passenger p5 is on floor 5.- Passenger p6 is on floor 2.
+Action Path: ['(board p4 slow0-0 n2 0 1)', '(move-up-slow slow0-0 n2 n3)', '(move-up-fast fast1 n3 n5)', '(move-down-slow slow0-0 n3 n2)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: 

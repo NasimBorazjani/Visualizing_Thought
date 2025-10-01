@@ -1,0 +1,8 @@
+Parent State ID: 93
+State Depth: 18
+Action Taken: (board p0 slow0-0 n0 n0 n1)
+Action Reasoning: The next action should be to have p0 board the slow elevator at floor n1 to reach floor n0, completing their journey to the goal floor.
+State Description: - **fast0**: Fast elevator at floor 2 (n2), 0 passengers, capacity 2.- **fast1**: Fast elevator at floor 0 (n0), 0 passengers, capacity 2.- **slow0-0**: Slow elevator at floor 0 (n0), 1 passenger (p0), capacity 1.- **slow1-0**: Slow elevator at floor 3 (n3), 0 passengers, capacity 1.- **p0**: Onboard slow0-0 at floor 0 (n0).- **p1**: On floor 3 (n3).- **p2**: On floor 2 (n2).- **p3**: On floor 0 (n0).- **p4**: On floor 3 (n3).- **p5**: On floor 2 (n2).
+Action Path: ['(move-up-fast fast1 n3 n4)', '(board p2 fast1 n4 n0 n1)', '(board p3 fast1 n4 n1 n2)', '(move-down-fast fast1 n4 n2)', '(leave p2 fast1 n2 n2 n1)', '(move-down-fast fast1 n2 n0)', '(leave p3 fast1 n0 n1 n0)', '(move-up-fast fast0 n0 n1)', '(board p1 fast0 n1 n0 n1)', '(board p4 fast0 n1 n1 n2)', '(move-up-fast fast0 n1 n3)', '(leave p4 fast0 n3 n2 n1)', '(leave p1 fast0 n3 n1 n0)', '(board p5 fast0 n3 n0 n1)', '(move-down-fast fast0 n3 n2)', '(leave p5 fast0 n2 n1 n0)', '(move-down-slow slow0-0 n1 n0)', '(board p0 slow0-0 n0 n0 n1)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: 

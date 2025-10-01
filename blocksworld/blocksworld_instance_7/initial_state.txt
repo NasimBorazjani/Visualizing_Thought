@@ -1,0 +1,1 @@
+In the initial state, block c is on the table. Block b is stacked on top of block c. Block d is on top of block b, and block a is on top of block d. The hand is empty, and block a is clear, meaning there is no block on top of it.

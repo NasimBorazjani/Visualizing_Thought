@@ -1,0 +1,15 @@
+Current State ID: 32
+Current State Description: - Elevator fast0 is at floor 0 (n0), empty with a maximum capacity of 2.- Elevator fast1 is at floor 4 (n4), empty with a maximum capacity of 2.- Elevator slow0-0 is at floor 0 (n0), empty with a maximum capacity of 1.- Elevator slow1-0 is at floor 3 (n3), occupied with passenger p5, with a maximum capacity of 1.- Passenger p0 is on floor 0 (n0).- Passenger p1 is on floor 1 (n1).- Passenger p2 is on floor 4 (n4).- Passenger p3 is on floor 4 (n4).- Passenger p4 is on floor 1 (n1).- Passenger p5 is on board slow1-0 at floor 3 (n3).
+
+Child State ID: 45
+Action Taken: move-down-slow(slow1-0, n3, n2)
+State Description: - Elevator fast0 is at floor 0 (n0), empty with a maximum capacity of 2.- Elevator fast1 is at floor 4 (n4), empty with a maximum capacity of 2.- Elevator slow0-0 is at floor 0 (n0), empty with a maximum capacity of 1.- Elevator slow1-0 is at floor 2 (n2), occupied with passenger p5, with a maximum capacity of 1.- Passenger p0 is on floor 0 (n0).- Passenger p1 is on floor 1 (n1).- Passenger p2 is on floor 4 (n4).- Passenger p3 is on floor 4 (n4).- Passenger p4 is on floor 1 (n1).- Passenger p5 is on board slow1-0 at floor 2 (n2).
+
+Child State ID: 46
+Action Taken: board(p2, fast1, n4, 0, 1)
+State Description: - Elevator fast0 is at floor 0 (n0), empty with a maximum capacity of 2.- Elevator fast1 is at floor 4 (n4), occupied with passenger p2, and has a maximum capacity of 2.- Elevator slow0-0 is at floor 0 (n0), empty with a maximum capacity of 1.- Elevator slow1-0 is at floor 3 (n3), occupied with passenger p5, with a maximum capacity of 1.- Passenger p0 is on floor 0 (n0).- Passenger p1 is on floor 1 (n1).- Passenger p2 is on board fast1 at floor 4 (n4).- Passenger p3 is on floor 4 (n4).- Passenger p4 is on floor 1 (n1).- Passenger p5 is on board slow1-0 at floor 3 (n3).
+
+Child State ID: 47
+Action Taken: board(p3, fast1, n4, 0, 1)
+State Description: - Elevator fast0 is at floor 0 (n0), empty with a capacity of 2.- Elevator fast1 is at floor 4 (n4), occupied with passenger p3, with a capacity of 2.- Elevator slow0-0 is at floor 0 (n0), empty with a capacity of 1.- Elevator slow1-0 is at floor 3 (n3), occupied with passenger p5, with a capacity of 1.- Passenger p0 is on floor 0 (n0).- Passenger p1 is on floor 1 (n1).- Passenger p2 is on floor 4 (n4).- Passenger p3 is on board fast1 at floor 4 (n4).- Passenger p4 is on floor 1 (n1).- Passenger p5 is on board slow1-0 at floor 3 (n3).
+

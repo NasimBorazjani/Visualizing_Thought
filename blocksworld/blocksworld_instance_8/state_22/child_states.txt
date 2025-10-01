@@ -1,0 +1,3 @@
+Current State ID: 22
+Current State Description: Block A is on the table and is clear. Block B remains on block D and is clear. Block C is clear and on the table. Block D is not clear and is on the table. The hand is empty.
+

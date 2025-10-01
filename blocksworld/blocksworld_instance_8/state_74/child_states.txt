@@ -1,0 +1,7 @@
+Current State ID: 74
+Current State Description: Block A is on the table and clear. Block B is on the table and clear. Block C is on the table and not clear, with block D stacked on it. Block D is on block C and clear. The hand is empty.
+
+Child State ID: 80
+Action Taken: pick-up(block_b)
+State Description: Block A is on the table and clear. Block B is held by the hand and not clear. Block C is on the table and not clear, with block D stacked on it. Block D is on block C and clear. The hand is holding block B, and is not empty.
+

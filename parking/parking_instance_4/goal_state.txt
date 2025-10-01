@@ -1,0 +1,5 @@
+The goal is to arrange the cars such that:
+- car_3 is parked at curb_3.
+- car_2 is parked at curb_2.
+- car_1 is parked at curb_1.
+- car_0 is parked at curb_0.

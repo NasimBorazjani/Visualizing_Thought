@@ -1,0 +1,53 @@
+State ID: 108
+Action Path: ['left(robot1, tile_1-4, tile_1-3)', 'left(robot1, tile_1-3, tile_1-2)', 'left(robot1, tile_1-2, tile_1-1)', 'left(robot1, tile_1-1, tile_1-0)', 'change-color(robot1, white, black)', 'paint-up(robot1, tile_0-0, tile_1-0, black)', 'right(robot1, tile_1-0, tile_1-1)', 'change-color(robot1, black, white)', 'paint-up(robot1, tile_0-1, tile_1-1, white)', 'right(robot1, tile_1-1, tile_1-2)', 'change-color(robot1, white, black)', 'paint-up(robot1, tile_0-2, tile_1-2, black)', 'right(robot1, tile_1-2, tile_1-3)', 'change-color(robot1, black, white)', 'paint-up(robot1, tile_0-3, tile_1-3, white)', 'right(robot1, tile_1-3, tile_1-4)', 'change-color(robot1, white, black)', 'paint-up(robot1, tile_0-4, tile_1-4, black)']
+Action Taken: paint-up(robot1, tile_0-4, tile_1-4, black)
+State Description: Tile_0-4 is now painted black. Robot1 remains on tile_1-4, holding black paint.
+Action Reasoning: The last action taken was a color change to black. According to the logical conclusions, after a color change, the next action should be to paint-up. Robot1 is currently on tile_1-4, holding black paint, and the tile directly above, tile_0-4, is not painted. Therefore, the best action is to paint-up, which will bring us closer to the goal state by painting tile_0-4 black, as required.
+Diagram Encoding: (text/identifier: tile_0-0, shape: rectangle, size: Average, position: row 0, column 0 of the tile grid, status: painted black)(text/identifier: tile_0-1, shape: rectangle, size: Average, position: row 0, column 1 of the tile grid, status: painted white)(text/identifier: tile_0-2, shape: rectangle, size: Average, position: row 0, column 2 of the tile grid, status: painted black)(text/identifier: tile_0-3, shape: rectangle, size: Average, position: row 0, column 3 of the tile grid, status: painted white)(text/identifier: tile_0-4, shape: rectangle, size: Average, position: row 0, column 4 of the tile grid, status: painted black)(text/identifier: tile_1-0, shape: rectangle, size: Average, position: row 1, column 0 of the tile grid, status: clear)(text/identifier: tile_1-1, shape: rectangle, size: Average, position: row 1, column 1 of the tile grid, status: clear)(text/identifier: tile_1-2, shape: rectangle, size: Average, position: row 1, column 2 of the tile grid, status: clear)(text/identifier: tile_1-3, shape: rectangle, size: Average, position: row 1, column 3 of the tile grid, status: clear)(text/identifier: tile_1-4, shape: rectangle, size: Average, position: row 1, column 4 of the tile grid, status: occupied by robot1)(text/identifier: robot1, shape: rectangle, size: smaller than any tile, position: inside tile_1-4, status: holding black paint gun)(text/identifier: color_choice_white, shape: none, size: small text, position: below all of the tiles, status: white color)(text/identifier: color_choice_black, shape: none, size: small text, position: below all of the tiles to the right of color_choice_white, status: black color)
+Diagram Code: import matplotlib.pyplot as plt
+import matplotlib.patches as patches
+
+# Create a figure and axis
+fig, ax = plt.subplots(figsize=(10, 5))
+
+# Define the properties of the tiles and robot
+tiles = [
+    {'id': 'tile_0-0', 'pos': (0, 4), 'color': 'black', 'status': 'painted black'},
+    {'id': 'tile_0-1', 'pos': (2, 4), 'color': 'white', 'status': 'painted white'},
+    {'id': 'tile_0-2', 'pos': (4, 4), 'color': 'black', 'status': 'painted black'},
+    {'id': 'tile_0-3', 'pos': (6, 4), 'color': 'white', 'status': 'painted white'},
+    {'id': 'tile_0-4', 'pos': (8, 4), 'color': 'black', 'status': 'painted black'},
+    {'id': 'tile_1-0', 'pos': (0, 2), 'color': 'lightgrey', 'status': 'clear'},
+    {'id': 'tile_1-1', 'pos': (2, 2), 'color': 'lightgrey', 'status': 'clear'},
+    {'id': 'tile_1-2', 'pos': (4, 2), 'color': 'lightgrey', 'status': 'clear'},
+    {'id': 'tile_1-3', 'pos': (6, 2), 'color': 'lightgrey', 'status': 'clear'},
+    {'id': 'tile_1-4', 'pos': (8, 2), 'color': 'lightgrey', 'status': 'occupied by robot1'},
+]
+
+robot = {'id': 'robot1', 'pos': (8.5, 2.5), 'color': 'black', 'status': 'holding black paint gun'}
+
+# Add tiles to the plot
+for tile in tiles:
+    rect = patches.Rectangle(tile['pos'], 2, 2, linewidth=1, edgecolor='black', facecolor=tile['color'])
+    ax.add_patch(rect)
+    ax.text(tile['pos'][0] + 0.1, tile['pos'][1] + 1.6, tile['id'], fontsize=8, verticalalignment='center', color='black')
+    ax.text(tile['pos'][0] + 0.1, tile['pos'][1] + 0.6, tile['status'], fontsize=8, verticalalignment='center', color='black')
+
+# Add robot to the plot
+robot_rect = patches.Rectangle(robot['pos'], 1, 1, linewidth=1, edgecolor='black', facecolor=robot['color'], alpha=0.5)
+ax.add_patch(robot_rect)
+ax.text(robot['pos'][0] + 0.05, robot['pos'][1] + 0.7, robot['id'], fontsize=8, verticalalignment='center', color='black')
+ax.text(robot['pos'][0] + 0.05, robot['pos'][1] + 0.2, robot['status'], fontsize=8, verticalalignment='center', color='black')
+
+# Set limits and aspect
+ax.set_xlim(-1, 11)
+ax.set_ylim(0, 7)
+ax.set_aspect('equal')
+ax.axis('off')
+
+# Save the figure
+plt.savefig('tiles_instance_3/state_108/attempts/diagram_attempts/diagram_attempt_1.png', bbox_inches='tight')
+plt.close()
+Diagram Picture Path: tiles_instance_3/state_108/diagram.png
+Cost: 18.0
+

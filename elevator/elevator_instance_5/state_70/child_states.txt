@@ -1,0 +1,7 @@
+Current State ID: 70
+Current State Description: - **fast0**: A fast elevator at floor 3 (n3), with 0 passengers and a capacity of 2.- **fast1**: A fast elevator at floor 0 (n0), with 0 passengers and a capacity of 2.- **slow0-0**: A slow elevator at floor 1 (n1), with 0 passengers and a capacity of 1.- **slow1-0**: A slow elevator at floor 3 (n3), with 0 passengers and a capacity of 1.- **p0**: On floor 1 (n1).- **p1**: On floor 3 (n3).- **p2**: On floor 2 (n2).- **p3**: On floor 0 (n0).- **p4**: On floor 3 (n3), having left fast0.- **p5**: On floor 3 (n3).
+
+Child State ID: 78
+Action Taken: (board p5 fast0 n3 n0 n1)
+State Description: - **fast0**: A fast elevator at floor 3 (n3), with 1 passenger (p5) and a capacity of 2.- **fast1**: A fast elevator at floor 0 (n0), with 0 passengers and a capacity of 2.- **slow0-0**: A slow elevator at floor 1 (n1), with 0 passengers and a capacity of 1.- **slow1-0**: A slow elevator at floor 3 (n3), with 0 passengers and a capacity of 1.- **p0**: On floor 1 (n1).- **p1**: On floor 3 (n3).- **p2**: On floor 2 (n2).- **p3**: On floor 0 (n0).- **p4**: On floor 3 (n3).- **p5**: Onboard fast0 at floor 3 (n3).
+

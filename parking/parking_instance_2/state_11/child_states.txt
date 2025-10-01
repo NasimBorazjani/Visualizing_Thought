@@ -1,0 +1,11 @@
+Current State ID: 11
+Current State Description: - Curb_0: Empty and clear, as car_2 has moved.- Curb_1: Car_1 is parked at the curb and is clear.- Curb_2: Car_0 is parked at the curb, and car_2 is double-parked behind it. Car_2 is clear.- Curb_3: Car_3 is parked at the curb and is clear.
+
+Child State ID: 14
+Action Taken: (move-car-to-curb car_2 car_0 curb_0)
+State Description: - Curb_0: Car_2 is parked at the curb and is clear.- Curb_1: Car_1 is parked at the curb and is clear.- Curb_2: Car_0 is parked at the curb and is clear.- Curb_3: Car_3 is parked at the curb and is clear.- Car_0: Parked on curb_2, clear.- Car_1: Parked on curb_1, clear.- Car_2: Parked on curb_0, clear.- Car_3: Parked on curb_3, clear.
+
+Child State ID: 15
+Action Taken: (move-car-to-car car_2 car_0 car_3)
+State Description: - Curb_0: Empty and clear.- Curb_1: Car_1 is parked at the curb and is clear.- Curb_2: Car_0 is parked at the curb and is clear.- Curb_3: Car_3 is parked at the curb with car_2 double-parked behind it. Car_2 is clear.
+

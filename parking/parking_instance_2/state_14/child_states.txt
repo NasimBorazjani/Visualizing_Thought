@@ -1,0 +1,3 @@
+Current State ID: 14
+Current State Description: - Curb_0: Car_2 is parked at the curb and is clear.- Curb_1: Car_1 is parked at the curb and is clear.- Curb_2: Car_0 is parked at the curb and is clear.- Curb_3: Car_3 is parked at the curb and is clear.- Car_0: Parked on curb_2, clear.- Car_1: Parked on curb_1, clear.- Car_2: Parked on curb_0, clear.- Car_3: Parked on curb_3, clear.
+

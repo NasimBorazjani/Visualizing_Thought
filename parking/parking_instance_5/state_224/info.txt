@@ -1,0 +1,8 @@
+Parent State ID: 219
+State Depth: 17
+Action Taken: (move-car-to-car car5 car0 car4)
+Action Reasoning: To achieve the goal state where car0 is clear and the parked position allows swapping if needed, I should move car5 behind car4 to keep it outside of its final desired position.
+State Description: Curb_0: Contains car0, parked and clear.  Curb_1: Contains car2, parked and clear.  Curb_2: Contains car1, parked and clear.  Curb_3: Contains car3, parked and clear.  Curb_4: Contains car4, with car5 double parked and clear behind it.  Car0: Parked and clear in curb0.  Car1: Parked and clear in curb2.  Car2: Parked and clear in curb1.  Car3: Parked and clear in curb3.  Car4: Parked in curb4, and blocked by car5.  Car5: Behind car4 in curb4, double parked and clear.
+Action Path: ['(move-car-to-curb car0 car4 curb4)', '(move-curb-to-car car5 curb3 car4)', '(move-curb-to-curb car3 curb2 curb3)', '(move-car-to-car car5 car4 car0)', '(move-car-to-curb car1 car2 curb2)', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', 'No action needed', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', '(move-car-to-car car5 car0 car4)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: 

@@ -1,0 +1,4 @@
+- Curb_0: Car_1 is parked on it and is clear.
+- Curb_1: Car_3 is parked on it and is clear.
+- Curb_2: Car_2 is parked on it and is clear.
+- Curb_3: Car_0 is parked on it and is clear.

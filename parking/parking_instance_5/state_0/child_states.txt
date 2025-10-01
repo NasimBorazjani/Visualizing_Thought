@@ -1,0 +1,11 @@
+Current State ID: 0
+Current State Description: Curb_0 has car_4 on it, and car_0 is double-parked behind car_4. Car_0 is clear. Curb_1 has car_2 on it, and car_1 is double-parked behind car_2. Car_1 is clear. Curb_2 has car_3 on it. Car_3 is clear. Curb_3 has car_5 on it. Car_5 is clear. Curb_4 is empty.
+
+Child State ID: 1
+Action Taken: (move-car-to-curb car0 car4 curb4)
+State Description: Curb_0 has car_4 on it. Car_4 is clear. Curb_1 has car_2 on it, and car_1 is double-parked behind car_2. Car_1 is clear. Curb_2 has car_3 on it. Car_3 is clear. Curb_3 has car_5 on it. Car_5 is clear. Curb_4 has car_0 on it. Car_0 is clear.
+
+Child State ID: 5
+Action Taken: (move-curb-to-car car0 curb_0 car5)
+State Description: Curb_0 now only has car4 on it, which remains blocked. Curb_1 remains unchanged with car2 and car1 blocked behind. Curb_2 has car3 parked, clear. Curb_3 has car5 still on it, now not blocked with car0 behind and not clear as paired with car0. Curb_4 is empty.
+

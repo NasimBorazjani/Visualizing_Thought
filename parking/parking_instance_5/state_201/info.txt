@@ -1,0 +1,8 @@
+Parent State ID: 195
+State Depth: 16
+Action Taken: (move-car-to-curb car5 car4 curb3)
+Action Reasoning: Car5 is double-parked behind car4 and needs to be moved to curb0 behind car0 to achieve the goal state. Therefore, it must be moved to a clearer curb temporarily before executing it there.
+State Description: Curb_0: Contains car0, parked and clear.  Curb_1: Contains car2, parked and clear.  Curb_2: Contains car1, parked and clear.  Curb_3: Contains car3, parked and clear, and car5 double parked behind it.  Curb_4: Contains car4, parked and clear.  Car0: Parked and clear in curb0.  Car1: Parked and clear in curb2.  Car2: Parked and clear in curb1.  Car3: Parked and clear in curb3.  Car4: Parked and clear in curb4.  Car5: Double parked and clear behind car3 in curb3.
+Action Path: ['(move-car-to-curb car0 car4 curb4)', '(move-curb-to-car car5 curb3 car4)', '(move-curb-to-curb car3 curb2 curb3)', '(move-car-to-car car5 car4 car0)', '(move-car-to-curb car1 car2 curb2)', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', 'No action needed', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', '(move-car-to-car car5 car0 car4)', '(move-car-to-curb car5 car4 curb3)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: Action places car5 in curb3, violating goal state's constraints.

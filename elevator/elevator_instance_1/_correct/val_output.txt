@@ -1,0 +1,183 @@
+Type-checking move-up-slow
+...action passes type checking.
+Type-checking move-down-slow
+...action passes type checking.
+Type-checking move-up-fast
+...action passes type checking.
+Type-checking move-down-fast
+...action passes type checking.
+Type-checking board
+...action passes type checking.
+Type-checking leave
+...action passes type checking.
+Checking plan: <PATH_REMOVED>
+Plan to validate:
+
+Plan size: 18
+1:
+(board p2 fast1 n3 n0 n1)
+ 
+2:
+(move-up-fast fast1 n3 n5)
+ 
+3:
+(move-up-fast fast0 n0 n1)
+ 
+4:
+(leave p2 fast1 n5 n1 n0)
+ 
+5:
+(board p5 fast1 n5 n0 n1)
+ 
+6:
+(move-down-fast fast1 n5 n0)
+ 
+7:
+(leave p5 fast1 n0 n1 n0)
+ 
+8:
+(move-up-fast fast0 n1 n2)
+ 
+9:
+(move-up-fast fast0 n2 n4)
+ 
+10:
+(board p0 fast0 n4 n0 n1)
+ 
+11:
+(move-down-fast fast0 n4 n2)
+ 
+12:
+(leave p0 fast0 n2 n1 n0)
+ 
+13:
+(board p4 fast0 n2 n0 n1)
+ 
+14:
+(move-up-fast fast0 n2 n4)
+ 
+15:
+(leave p4 fast0 n4 n1 n0)
+ 
+16:
+(board p3 fast0 n4 n0 n1)
+ 
+17:
+(move-up-fast fast0 n4 n5)
+ 
+18:
+(leave p3 fast0 n5 n1 n0)
+ 
+
+Plan Validation details
+-----------------------
+
+Checking next happening (time 1)
+Deleting (passenger-at p2 n3)
+Deleting (passengers fast1 n0)
+Adding (boarded p2 fast1)
+Adding (passengers fast1 n1)
+
+Checking next happening (time 2)
+Deleting (lift-at fast1 n3)
+Adding (lift-at fast1 n5)
+Updating (total-cost) (0) by 7 increase
+
+Checking next happening (time 3)
+Deleting (lift-at fast0 n0)
+Adding (lift-at fast0 n1)
+Updating (total-cost) (7) by 4 increase
+
+Checking next happening (time 4)
+Deleting (boarded p2 fast1)
+Deleting (passengers fast1 n1)
+Adding (passenger-at p2 n5)
+Adding (passengers fast1 n0)
+
+Checking next happening (time 5)
+Deleting (passenger-at p5 n5)
+Deleting (passengers fast1 n0)
+Adding (boarded p5 fast1)
+Adding (passengers fast1 n1)
+
+Checking next happening (time 6)
+Deleting (lift-at fast1 n5)
+Adding (lift-at fast1 n0)
+Updating (total-cost) (11) by 16 increase
+
+Checking next happening (time 7)
+Deleting (boarded p5 fast1)
+Deleting (passengers fast1 n1)
+Adding (passenger-at p5 n0)
+Adding (passengers fast1 n0)
+
+Checking next happening (time 8)
+Deleting (lift-at fast0 n1)
+Adding (lift-at fast0 n2)
+Updating (total-cost) (27) by 4 increase
+
+Checking next happening (time 9)
+Deleting (lift-at fast0 n2)
+Adding (lift-at fast0 n4)
+Updating (total-cost) (31) by 7 increase
+
+Checking next happening (time 10)
+Deleting (passenger-at p0 n4)
+Deleting (passengers fast0 n0)
+Adding (boarded p0 fast0)
+Adding (passengers fast0 n1)
+
+Checking next happening (time 11)
+Deleting (lift-at fast0 n4)
+Adding (lift-at fast0 n2)
+Updating (total-cost) (38) by 7 increase
+
+Checking next happening (time 12)
+Deleting (boarded p0 fast0)
+Deleting (passengers fast0 n1)
+Adding (passenger-at p0 n2)
+Adding (passengers fast0 n0)
+
+Checking next happening (time 13)
+Deleting (passenger-at p4 n2)
+Deleting (passengers fast0 n0)
+Adding (boarded p4 fast0)
+Adding (passengers fast0 n1)
+
+Checking next happening (time 14)
+Deleting (lift-at fast0 n2)
+Adding (lift-at fast0 n4)
+Updating (total-cost) (45) by 7 increase
+
+Checking next happening (time 15)
+Deleting (boarded p4 fast0)
+Deleting (passengers fast0 n1)
+Adding (passenger-at p4 n4)
+Adding (passengers fast0 n0)
+
+Checking next happening (time 16)
+Deleting (passenger-at p3 n4)
+Deleting (passengers fast0 n0)
+Adding (boarded p3 fast0)
+Adding (passengers fast0 n1)
+
+Checking next happening (time 17)
+Deleting (lift-at fast0 n4)
+Adding (lift-at fast0 n5)
+Updating (total-cost) (52) by 4 increase
+
+Checking next happening (time 18)
+Deleting (boarded p3 fast0)
+Deleting (passengers fast0 n1)
+Adding (passenger-at p3 n5)
+Adding (passengers fast0 n0)
+Plan executed successfully - checking goal
+Plan valid
+Final value: 56 
+
+Successful plans:
+Value: 56
+ <PATH_REMOVED> 56 
+
+
+Plan is VALID!! (Cost: $16.3658, Time: 26316.80s, States: 191, Cost/State: $0.085685)

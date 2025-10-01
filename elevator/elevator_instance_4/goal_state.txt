@@ -1,0 +1,9 @@
+Six passengers need to end up on the following floors:
+- Passenger p0 needs to be on floor 0 (n0).
+- Passenger p3 needs to be on floor 0 (n0).
+- Passenger p2 needs to be on floor 2 (n2).
+- Passenger p5 needs to be on floor 2 (n2).
+- Passenger p1 needs to be on floor 3 (n3).
+- Passenger p4 needs to be on floor 3 (n3).
+
+The goal is to ensure these passengers reach their final destinations from their initial locations.

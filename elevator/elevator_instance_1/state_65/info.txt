@@ -1,0 +1,8 @@
+Parent State ID: 49
+State Depth: 7
+Action Taken: (move-down-fast fast0 n4 n0)
+Action Reasoning: Move fast0 to floor 0 where p5 needs transport and fast1 can offload passengers.
+State Description: - **fast0**: At floor 0, 0/2 passengers, ready to board waiting passengers p5.- **fast1**: At floor 0, 2/2 passengers with p2 and p5 onboard; p5 at destination.- **slow0-0**: Staying at floor 2 now holds passenger p4 on its way to floor 4.- **p0**: On floor 4, waiting for transport.- **p1**: On floor 1, at destination.- **p2**: On board fast1 at floor 0, at destination.- **p3**: On floor 4, waiting for transport.- **p4**: On board slow0-0 at floor 2, heading to floor 4.- **p5**: At floor 0, at destination, can disembark from fast1.- **p6**: On floor 2, at destination.
+Action Path: ['(board p2 fast1 n3 0 1)', '(move-up-fast fast1 n3 n5)', '(board p5 fast1 n5 1 2)', '(move-up-fast fast0 n0 n4)', '(move-down-fast fast1 n5 n0)', '(board p4 slow0-0 n2 0 1)', '(move-down-fast fast0 n4 n0)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: 

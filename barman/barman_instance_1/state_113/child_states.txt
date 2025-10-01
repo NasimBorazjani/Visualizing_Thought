@@ -1,0 +1,3 @@
+Current State ID: 113
+Current State Description: - Shot1 is empty, used, held by right hand.- Shot2 is empty, used, on the table.- Shot3 is clean, empty, on the table.- Shaker1 contains cocktail1, shaken, at fill level l2, not clean, held by left hand.- Dispenser1 contains ingredient1 (color: red).- Dispenser2 contains ingredient2 (color: blue).- Left hand is holding shaker1.- Right hand is holding shot1.
+

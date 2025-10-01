@@ -1,0 +1,8 @@
+Parent State ID: 241
+State Depth: 20
+Action Taken: pour-shaker-to-shot(cocktail1, shot2, left_hand, shaker1, l2, l1)
+Action Reasoning: To progress towards the goal, pour the cocktail from the shaker into shot2, as shot2 is on the table and available. This will help us move towards having both cocktails in their respective shots.
+State Description: - Shot1: empty, clean, held by right hand.- Shot2: contains cocktail1, used, no longer empty, on the table.- Shot3: on the table, clean, empty.- Shaker1: held by left hand, empty, used, shaken, at fill level l1.- Dispenser1: contains ingredient1.- Dispenser2: contains ingredient2.- Left hand: holding shaker1.- Right hand: holding shot1.
+Action Path: ['grasp(left_hand, shot1)', 'fill-shot(shot1, ingredient1, left_hand, right_hand, dispenser1)', 'grasp(right_hand, shot2)', 'leave(left_hand, shot1)', 'fill-shot(shot2, ingredient2, right_hand, left_hand, dispenser2)', 'pour-shot-to-clean-shaker(shot2, ingredient2, shaker1, right_hand, l0, l1)', 'grasp(left_hand, shot1)', 'pour-shot-to-used-shaker(shot1, ingredient1, shaker1, left_hand, l1, l2)', 'leave(left_hand, shot1)', 'grasp(left_hand, shaker1)', 'shake(cocktail1, ingredient1, ingredient2, shaker1, left_hand, right_hand)', 'grasp(right_hand, shot1)', 'leave(left_hand, shaker1)', 'grasp(left_hand, shaker1)', 'leave(right_hand, shot1)', 'grasp(right_hand, shot1)', 'leave(left_hand, shaker1)', 'clean-shot(shot1, cocktail1, right_hand, left_hand)', 'grasp(left_hand, shaker1)', 'pour-shaker-to-shot(cocktail1, shot2, left_hand, shaker1, l2, l1)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: 

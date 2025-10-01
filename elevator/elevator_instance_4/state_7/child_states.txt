@@ -1,0 +1,11 @@
+Current State ID: 7
+Current State Description: - fast0: Fast elevator at floor n0, empty, capacity 2.- fast1: Fast elevator at floor n3, empty, capacity 2.- slow0-0: Slow elevator at floor n1, empty, capacity 1.- slow1-0: Slow elevator at floor n2, carrying passenger p5, capacity 1.- p0: On floor n1.- p1: On floor n1.- p2: On floor n4.- p3: On floor n4.- p4: On floor n1.- p5: Boarded on slow1-0 elevator, now at floor n2.
+
+Child State ID: 14
+Action Taken: leave(p5, slow1-0, n2, 1, 0)
+State Description: - fast0: Fast elevator at floor n0, empty, capacity 2.- fast1: Fast elevator at floor n3, empty, capacity 2.- slow0-0: Slow elevator at floor n1, empty, capacity 1.- slow1-0: Slow elevator at floor n2, empty, capacity 1.- p0: On floor n1.- p1: On floor n1.- p2: On floor n4.- p3: On floor n4.- p4: On floor n1.- p5: On floor n2.
+
+Child State ID: 15
+Action Taken: move-down-fast(fast1, n3, n1)
+State Description: - fast0: Fast elevator remains at floor n0, empty, capacity 2.- fast1: Fast elevator now at floor n1, empty, ready to pick up passengers, capacity 2.- slow0-0: Slow elevator still at floor n1, empty, capacity 1.- slow1-0: Slow elevator at floor n2 with passenger p5 on board, full, capacity 1.- p0: Still on floor n1.- p1: On floor n1, ready to board fast1.- p2: On floor n4.- p3: On floor n4.- p4: On floor n1.- p5: Boarded on slow1-0 elevator on floor n2.
+

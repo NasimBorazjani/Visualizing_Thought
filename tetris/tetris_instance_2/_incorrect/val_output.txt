@@ -1,0 +1,115 @@
+Type-checking move_square
+...action passes type checking.
+Type-checking move_two
+...action passes type checking.
+Type-checking move_l_right
+...action passes type checking.
+Type-checking move_l_left
+...action passes type checking.
+Type-checking move_l_up
+...action passes type checking.
+Type-checking move_l_down
+...action passes type checking.
+Checking plan: <PATH_REMOVED>
+Plan to validate:
+
+Plan size: 11
+1:
+(move_square f2-0f f3-0f square0)
+ 
+2:
+(move_square f2-1f f3-1f square1)
+ 
+3:
+(move_square f3-0f f4-0f square0)
+ 
+4:
+(move_l_down f0-0f f1-0f f1-1f f2-0f f2-1f rightl0)
+ 
+5:
+(move_square f3-1f f4-1f square1)
+ 
+6:
+(move_square f4-0f f5-0f square0)
+ 
+7:
+(move_l_down f2-0f f3-0f f3-1f f4-0f f4-1f rightl0)
+ 
+8:
+(move_square f4-1f f5-1f square1)
+ 
+9:
+(move_two f0-2f f1-2f f2-2f straight0)
+ 
+10:
+(move_two f1-2f f2-2f f3-2f straight0)
+ 
+11:
+(move_two f2-2f f3-2f f4-2f straight0)
+ 
+
+Plan Validation details
+-----------------------
+
+Checking next happening (time 1)
+Deleting (clear f3-0f)
+Deleting (at_square square0 f2-0f)
+Adding (clear f2-0f)
+Adding (at_square square0 f3-0f)
+Updating (total-cost) (0) by 1 increase
+
+Checking next happening (time 2)
+Deleting (clear f3-1f)
+Deleting (at_square square1 f2-1f)
+Adding (clear f2-1f)
+Adding (at_square square1 f3-1f)
+Updating (total-cost) (1) by 1 increase
+
+Checking next happening (time 3)
+Deleting (clear f4-0f)
+Deleting (at_square square0 f3-0f)
+Adding (clear f3-0f)
+Adding (at_square square0 f4-0f)
+Updating (total-cost) (2) by 1 increase
+
+Checking next happening (time 4)
+Deleting (clear f2-0f)
+Deleting (clear f2-1f)
+Deleting (at_right_l rightl0 f0-0f f1-0f f1-1f)
+Adding (clear f1-1f)
+Adding (clear f0-0f)
+Adding (at_right_l rightl0 f1-0f f2-0f f2-1f)
+Updating (total-cost) (3) by 3 increase
+
+Checking next happening (time 5)
+Deleting (clear f4-1f)
+Deleting (at_square square1 f3-1f)
+Adding (clear f3-1f)
+Adding (at_square square1 f4-1f)
+Updating (total-cost) (6) by 1 increase
+
+Checking next happening (time 6)
+Deleting (clear f5-0f)
+Deleting (at_square square0 f4-0f)
+Adding (clear f4-0f)
+Adding (at_square square0 f5-0f)
+Updating (total-cost) (7) by 1 increase
+
+Checking next happening (time 7)
+Plan failed because of unsatisfied precondition in:
+(move_l_down f2-0f f3-0f f3-1f f4-0f f4-1f rightl0)
+
+Plan failed to execute
+
+Plan Repair Advice:
+
+(move_l_down f2-0f f3-0f f3-1f f4-0f f4-1f rightl0) has an unsatisfied precondition at time 7
+(Follow each of:
+    (Set (clear f4-1f) to true)
+    and (Set (at_right_l rightl0 f2-0f f3-0f f3-1f) to true)
+)
+
+
+Failed plans:
+ <PATH_REMOVED> 
+

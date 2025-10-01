@@ -1,0 +1,7 @@
+Current State ID: 22
+Current State Description: - Shot1: Clean, empty, on the table.- Shot2: Clean, empty, on the table.- Shot3: Contains ingredient2, used, held by left hand.- Shaker1: Contains ingredient1, used, at fill level l1, on the table.- Dispenser1: Contains ingredient1 (red).- Dispenser2: Contains ingredient2 (blue).- Left hand: Holding shot3 containing ingredient2.- Right hand: Empty.- Cocktail1: Defined by mixing ingredient1 and ingredient2.- Cocktail2: Defined by mixing ingredient1 and ingredient2.
+
+Child State ID: 23
+Action Taken: pour-shot-to-used-shaker(shot3, ingredient2, shaker1, left, l1, l2)
+State Description: - Shot1: Clean, empty, on the table.- Shot2: Clean, empty, on the table.- Shot3: Empty, used, held by left hand.- Shaker1: Contains ingredient1 and ingredient2, used, at fill level l2, on the table.- Dispenser1: Contains ingredient1 (red).- Dispenser2: Contains ingredient2 (blue).- Left hand: Holding empty shot3.- Right hand: Empty.- Cocktail1: Defined by mixing ingredient1 and ingredient2.- Cocktail2: Defined by mixing ingredient1 and ingredient2.
+

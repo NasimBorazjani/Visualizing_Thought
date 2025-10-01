@@ -1,0 +1,8 @@
+Parent State ID: 109
+State Depth: 13
+Action Taken: clean-shot(shot1, cocktail1, right_hand, left_hand)
+Action Reasoning: To pour the cocktail into shot1, we must first clean shot1 since it's used. Cleaning shot1 will satisfy the precondition for pouring the cocktail.
+State Description: - Shot1 is clean and empty on the table.- Shot2 is empty, used, and on the table.- Shot3 is clean and empty on the table.- Shaker1 contains cocktail1, is used, shaken, at fill level l2, and is held by the left hand.- Dispenser1 contains ingredient1 (color: red).- Dispenser2 contains ingredient2 (color: blue).- Left hand is holding shaker1.- Right hand is holding shot1.
+Action Path: ['grasp(left_hand, shot1)', 'fill-shot(shot1, ingredient1, left_hand, right_hand, dispenser1)', 'grasp(right_hand, shot2)', 'leave(left_hand, shot1)', 'fill-shot(shot2, ingredient2, right_hand, left_hand, dispenser2)', 'pour-shot-to-clean-shaker(shot2, ingredient2, shaker1, right_hand, l0, l1)', 'grasp(left_hand, shot1)', 'pour-shot-to-used-shaker(shot1, ingredient1, shaker1, left_hand, l1, l2)', 'grasp(left_hand, shaker1)', 'shake(cocktail1, ingredient1, ingredient2, shaker1, left_hand, right_hand)', 'leave(left_hand, shaker1)', 'grasp(left_hand, shaker1)', 'clean-shot(shot1, cocktail1, right_hand, left_hand)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: 

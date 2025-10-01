@@ -1,0 +1,8 @@
+Parent State ID: 180
+State Depth: 18
+Action Taken: clean-shot(shot1, cocktail1, right_hand, left_hand)
+Action Reasoning: We need to clean shot1 as it's required to be clean before transferring the cocktail. This will satisfy the precondition for pouring the cocktail into shot1.
+State Description: - Shot1: cleaned, empty, on the table.- Shot2: empty, used, on the table.- Shot3: clean, empty, on the table.- Shaker1: held by left hand, contains cocktail1, used, shaken, at fill level l2.- Dispenser1: contains ingredient1.- Dispenser2: contains ingredient2.- Left hand: holding shaker1.- Right hand: empty and available.
+Action Path: ['grasp(left_hand, shot1)', 'fill-shot(shot1, ingredient1, left_hand, right_hand, dispenser1)', 'grasp(right_hand, shot2)', 'leave(left_hand, shot1)', 'fill-shot(shot2, ingredient2, right_hand, left_hand, dispenser2)', 'pour-shot-to-clean-shaker(shot2, ingredient2, shaker1, right_hand, l0, l1)', 'grasp(left_hand, shot1)', 'pour-shot-to-used-shaker(shot1, ingredient1, shaker1, left_hand, l1, l2)', 'leave(left_hand, shot1)', 'grasp(left_hand, shaker1)', 'shake(cocktail1, ingredient1, ingredient2, shaker1, left_hand, right_hand)', 'grasp(right_hand, shot1)', 'leave(left_hand, shaker1)', 'grasp(left_hand, shaker1)', 'leave(right_hand, shot1)', 'grasp(right_hand, shot1)', 'leave(right_hand, shot1)', 'clean-shot(shot1, cocktail1, right_hand, left_hand)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: Right hand is not holding shot1, and left hand is not empty.

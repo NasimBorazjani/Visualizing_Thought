@@ -1,0 +1,1 @@
+Block 'b' is on the table with block 'a' on top of it. Block 'c' is on the table with block 'd' on top of it.

@@ -1,0 +1,8 @@
+Parent State ID: 256
+State Depth: 21
+Action Taken: (move-car-to-curb car2 car1 curb2)
+Action Reasoning: To start adjusting toward our goal layout, we need car2 to occupy curb2. By flipping car2 and car1 between curbs 1 and 2, we place car2 in its final position for curb2.
+State Description: Curb_0: Contains car0, parked and blocked, with car5 double parked and clear behind it.  Curb_1: Clear and empty.  Curb_2: Contains car2, parked and clear.  Curb_3: Contains car3, parked and clear.  Curb_4: Contains car4, parked and clear.  Car0: Parked and blocked in curb0, with car5 double parked behind it.  Car1: Temporarily parked behind car2 in curb2.  Car2: Parked and clear in curb2.  Car3: Parked and clear in curb3.  Car4: Parked and clear in curb4.  Car5: Double parked and clear behind car0 in curb0.
+Action Path: ['(move-car-to-curb car0 car4 curb4)', '(move-curb-to-car car5 curb3 car4)', '(move-curb-to-curb car3 curb2 curb3)', '(move-car-to-car car5 car4 car0)', '(move-car-to-curb car1 car2 curb2)', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', 'No action needed', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', '(move-car-to-car car5 car0 car4)', '(move-car-to-car car5 car4 car0)', '(move-car-to-curb car2 car1 curb2)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: Precondition that car2 is behind car1 is violated.

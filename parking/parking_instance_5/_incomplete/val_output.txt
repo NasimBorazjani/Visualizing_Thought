@@ -1,0 +1,16 @@
+Type-checking move-curb-to-curb
+...action passes type checking.
+Type-checking move-curb-to-car
+...action passes type checking.
+Type-checking move-car-to-curb
+...action passes type checking.
+Type-checking move-car-to-car
+...action passes type checking.
+Checking plan: <PATH_REMOVED>
+Bad plan file!
+
+
+Failed plans:
+ <PATH_REMOVED> 
+
+no plan produced

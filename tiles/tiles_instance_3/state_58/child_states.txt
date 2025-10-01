@@ -1,0 +1,11 @@
+Current State ID: 58
+Current State Description: Robot1 moves from tile_1-3 to tile_1-4, occupying tile_1-4 and leaving tile_1-3 clear.
+
+Child State ID: 60
+Action Taken: change-color(robot1, white, black)
+State Description: Robot1, located on tile_1-4, changes its paint gun color from white to black.
+
+Child State ID: 61
+Action Taken: paint-up(robot1, tile_0-4, tile_1-4, white)
+State Description: Robot1, standing on tile_1-4, paints the tile above it, tile_0-4, with white paint. Tile_0-4 is now painted white and no longer clear.
+

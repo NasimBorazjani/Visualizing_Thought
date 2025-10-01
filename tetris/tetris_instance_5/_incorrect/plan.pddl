@@ -1,0 +1,8 @@
+(move_square f2-0f f3-0f square1)
+(move_l_down f2-1f f3-1f f3-2f f4-1f f4-2f rightl0)
+(move_l_down f0-1f f1-1f f1-2f f2-2f f2-3f rightl1)
+(move_l_down f3-1f f4-1f f4-2f f5-1f f5-2f rightl0)
+(move_square f1-0f f2-0f square0)
+(move_l_down f1-1f f2-2f f2-3f f3-2f f3-3f rightl1)
+(move_square f2-0f f3-1f square0)
+(move_l_down f2-2f f3-2f f3-3f f4-2f f4-3f rightl1)

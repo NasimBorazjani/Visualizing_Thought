@@ -1,0 +1,8 @@
+Parent State ID: 37
+State Depth: 3
+Action Taken: (move-curb-to-curb car_2 curb_0 curb_2)
+Action Reasoning: Car_2 needs to be in curb_2, so I will move car_2 from curb_0 to curb_2 using available positions.
+State Description: Curb_0: Empty and clear. Curb_1: car_0 parked and clear. Curb_2: car_2 parked, curb is not clear. Curb_3: car_3 parked and clear. Car_0 is located in curb_1, clear. Car_1 is currently in curb_yes, parked and clear. Car_2 is located in curb_2, not clear. Car_3 is located in curb_3, clear.
+Action Path: ['(move-curb-to-curb car_3 curb_2 curb_3)', '(move-car-to-curb car_1 car_2 curb_2)', '(move-curb-to-curb car_2 curb_0 curb_2)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: 

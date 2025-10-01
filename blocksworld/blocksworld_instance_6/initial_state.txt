@@ -1,0 +1,1 @@
+There are four blocks: a, b, c, and d. Block b is on the table. Block c is on top of block b. Block a is on top of block c. Block d is on top of block a. The hand is empty, and block d is clear.

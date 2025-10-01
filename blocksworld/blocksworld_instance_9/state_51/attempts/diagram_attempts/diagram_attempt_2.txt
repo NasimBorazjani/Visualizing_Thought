@@ -1,0 +1,8 @@
+Attempt Number: 2
+Error Message: Block d's position and status are incorrect; it should still be on block b, not on the table.
+
+Diagram Encoding:
+(text/identifier: block_a, shape: rectangle, size: medium, position: on block_c, status: clear)(text/identifier: block_b, shape: rectangle, size: medium, position: in hand, status: held)(text/identifier: block_c, shape: rectangle, size: medium, position: on table, status: supports block_a)(text/identifier: block_d, shape: rectangle, size: medium, position: on table, status: clear)(text/identifier: table, shape: large rectangle, size: covers all blocks, position: bottom-most, status: supports blocks c, d)(text/identifier: hand, shape: oval, size: small, position: above all, status: holding block_b)
+
+Diagram Code:
+None

@@ -1,0 +1,8 @@
+Parent State ID: 74
+State Depth: 5
+Action Taken: (move-car-to-curb car5 car4 curb4)
+Action Reasoning: Car5 needs to move behind car0 in curb4 to achieve the goal state. Moving car5 there will allow curb0 to have car4 as required in the goal.
+State Description: Curb_0: Contains car4, clear.Curb_1: Contains car2, clear.Curb_2: Contains car1, clear.Curb_3: Contains car3, clear.Curb_4: Contains car0, with car5 double parked behind it; car0 is blocked, car5 is clear.Car0: Parked and blocked in curb4.Car1: Parked and clear in curb2.Car2: Parked and clear in curb1.Car3: Parked and clear in curb3.Car4: Parked and clear in curb0.Car5: Double parked, clear, behind car0 in curb4.
+Action Path: ['(move-car-to-curb car0 car4 curb4)', '(move-curb-to-car car5 curb3 car4)', '(move-curb-to-curb car3 curb2 curb3)', '(move-car-to-curb car1 car2 curb2)', '(move-car-to-curb car5 car4 curb4)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: 

@@ -1,0 +1,11 @@
+Current State ID: 87
+Current State Description: - Elevator fast0 remains at floor 0 (n0), empty, capacity 2.- Elevator fast1 is now at floor 2 (n2) with passengers p2 and p3 on board, capacity 2/2.- Elevator slow0-0 remains at floor 0 (n0), empty, capacity 1.- Elevator slow1-0 is at floor 2 (n2), empty, capacity 1.- Passenger p0 is on floor 0 (n0).- Passenger p1 is on floor 1 (n1).- Passenger p2 is on board fast1 at floor 2 (n2).- Passenger p3 is on board fast1 at floor 2 (n2).- Passenger p4 is on floor 1 (n1).- Passenger p5 is on floor 2 (n2).
+
+Child State ID: 101
+Action Taken: leave(p2, fast1, n2, 2, 1)
+State Description: - Elevator fast0 remains at floor 0 (n0), empty, capacity 2.- Elevator fast1 is at floor 2 (n2) with passenger p3 on board, capacity 1/2.- Elevator slow0-0 remains at floor 0 (n0), empty, capacity 1.- Elevator slow1-0 is at floor 2 (n2), empty, capacity 1.- Passenger p0 is on floor 0 (n0).- Passenger p1 is on floor 1 (n1).- Passenger p2 is on floor 2 (n2).- Passenger p3 is on board fast1 at floor 2 (n2).- Passenger p4 is on floor 1 (n1).- Passenger p5 is on floor 2 (n2).
+
+Child State ID: 102
+Action Taken: move-up-fast(fast0, n0, n3)
+State Description: - Elevator fast0 is now at floor 3 (n3), empty, with a capacity of 2.- Elevator fast1 remains at floor 2 (n2) with passengers p2 and p3 on board, full capacity.- Elevator slow0-0 remains at floor 0 (n0), empty, with a capacity of 1.- Elevator slow1-0 remains at floor 2 (n2), empty, with a capacity of 1.- Passenger p0 is on floor 0 (n0).- Passenger p1 is on floor 1 (n1).- Passenger p2 is aboard fast1 on floor 2 (n2).- Passenger p3 is aboard fast1 on floor 2 (n2).- Passenger p4 is on floor 1 (n1).- Passenger p5 is on floor 2 (n2).
+

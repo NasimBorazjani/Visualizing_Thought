@@ -1,0 +1,69 @@
+State ID: 98
+Action Path: ['grasp(left, shot3)', 'fill-shot(shot3, ingredient1, left, right, dispenser1)', 'pour-shot-to-clean-shaker(shot3, ingredient1, shaker1, left, l0, l1)', 'clean-shot(shot3, ingredient1, left, right)', 'fill-shot(shot3, ingredient2, left, right, dispenser2)', 'pour-shot-to-used-shaker(shot3, ingredient2, shaker1, left, l1, l2)', 'leave(left, shot3)', 'grasp(left, shaker1)', 'shake(cocktail1, ingredient1, ingredient2, shaker1, left, right)', 'pour-shaker-to-shot(cocktail1, shot2, left, shaker1, l2, l1)', 'empty-shaker(left, shaker1, cocktail1, l1, l0)', 'clean-shaker(left, right, shaker1)', 'leave(left, shaker1)', 'grasp(left, shot3)', 'clean-shot(shot3, ingredient2, left, right)', 'fill-shot(shot3, ingredient1, left, right, dispenser1)', 'pour-shot-to-clean-shaker(shot3, ingredient1, shaker1, left, l0, l1)', 'clean-shot(shot3, ingredient1, left, right)', 'fill-shot(shot3, ingredient2, left, right, dispenser2)', 'pour-shot-to-used-shaker(shot3, ingredient2, shaker1, left, l1, l2)', 'leave(left, shot3)', 'grasp(left, shaker1)', 'shake(cocktail2, ingredient1, ingredient2, shaker1, left, right)', 'pour-shaker-to-shot(cocktail2, shot1, left, shaker1, l2, l1)']
+Action Taken: pour-shaker-to-shot(cocktail2, shot1, left, shaker1, l2, l1)
+State Description: - Shot1: Contains cocktail2, used, on the table.- Shot2: Contains cocktail1, used, on the table.- Shot3: Empty, used, on the table.- Shaker1: Empty, used, unshaken, at fill level l1, held by left hand.- Dispenser1: Contains ingredient1 (red).- Dispenser2: Contains ingredient2 (blue).- Left hand: Holding shaker1.- Right hand: Empty.- Cocktail1: Created by mixing ingredient1 and ingredient2.- Cocktail2: Created by mixing ingredient1 and ingredient2.
+Action Reasoning: The next action should be to pour the cocktail2 from shaker1 into shot1, as this will move us closer to achieving the goal state where shot1 contains cocktail2.
+Diagram Encoding: (text/identifier: shot_1, shape: rectangle, size: small, position: on the table to the left, status: contains cocktail2, used, clear)(text/identifier: shot_2, shape: rectangle, size: small, position: on the table in the center, status: contains cocktail1, used, clear)(text/identifier: shot_3, shape: rectangle, size: small, position: on the table to the right, status: empty, used, clear)(text/identifier: shaker_1, shape: circle, size: medium, position: held by left hand, status: empty, used, unshaken, at fill level l1, not clear)(text/identifier: dispenser_1, shape: rectangle, size: medium, position: above shot_1, status: contains ingredient1 (color: red))(text/identifier: dispenser_2, shape: rectangle, size: medium, position: above shot_3, status: contains ingredient2 (color: blue))(text/identifier: left_hand, shape: rectangle, size: small, position: held by bartender, status: holding shaker1)(text/identifier: right_hand, shape: rectangle, size: small, position: held by bartender, status: empty)(text/identifier: cocktail_1, shape: none, size: none, position: not applicable, status: created by mixing ingredient1 and ingredient2)(text/identifier: cocktail_2, shape: none, size: none, position: not applicable, status: created by mixing ingredient1 and ingredient2)
+Diagram Code: import matplotlib.pyplot as plt
+import matplotlib.patches as patches
+
+# Create a figure and axis
+fig, ax = plt.subplots(figsize=(10, 7))
+
+# Define colors
+ingredient1_color = 'red'
+ingredient2_color = 'blue'
+used_color = 'pink'
+clean_empty_color = 'lightgrey'
+hand_empty_color = 'whitesmoke'
+text_color = 'black'
+
+# Add dispensers
+ax.add_patch(patches.Rectangle((0.5, 8), 2, 1, edgecolor='black', facecolor=ingredient1_color))
+ax.text(1.5, 8.5, 'dispenser_1\n(ingredient1)', color=text_color, ha='center', va='center', fontsize=8)
+
+ax.add_patch(patches.Rectangle((6.5, 8), 2, 1, edgecolor='black', facecolor=ingredient2_color))
+ax.text(7.5, 8.5, 'dispenser_2\n(ingredient2)', color=text_color, ha='center', va='center', fontsize=8)
+
+# Add shots
+ax.add_patch(patches.Rectangle((0.5, 5), 1, 1, edgecolor='black', facecolor=used_color))
+ax.text(1, 5.5, 'shot_1\ncontains cocktail2,\nused', color=text_color, ha='center', va='center', fontsize=8)
+
+ax.add_patch(patches.Rectangle((4.5, 5), 1, 1, edgecolor='black', facecolor=used_color))
+ax.text(5, 5.5, 'shot_2\ncontains cocktail1,\nused', color=text_color, ha='center', va='center', fontsize=8)
+
+ax.add_patch(patches.Rectangle((8.5, 5), 1, 1, edgecolor='black', facecolor=used_color))
+ax.text(9, 5.5, 'shot_3\nempty, used', color=text_color, ha='center', va='center', fontsize=8)
+
+# Add shaker
+ax.add_patch(patches.Circle((1, 2), 0.75, edgecolor='black', facecolor=used_color))
+ax.text(1, 2, 'shaker_1\nempty, used,\nunshaken, l1', color=text_color, ha='center', va='center', fontsize=8)
+
+# Add hands
+ax.add_patch(patches.Rectangle((0.5, 1), 1, 0.5, edgecolor='black', facecolor=used_color))
+ax.text(1, 1.25, 'left_hand\nholding shaker1', color=text_color, ha='center', va='center', fontsize=8)
+
+ax.add_patch(patches.Rectangle((8.5, 1), 1, 0.5, edgecolor='black', facecolor=hand_empty_color))
+ax.text(9, 1.25, 'right_hand\nempty', color=text_color, ha='center', va='center', fontsize=8)
+
+# Add legend
+legend_elements = [
+    patches.Patch(facecolor=ingredient1_color, edgecolor='black', label='ingredient1'),
+    patches.Patch(facecolor=ingredient2_color, edgecolor='black', label='ingredient2'),
+    patches.Patch(facecolor=used_color, edgecolor='black', label='used'),
+    patches.Patch(facecolor=clean_empty_color, edgecolor='black', label='clean, empty'),
+    patches.Patch(facecolor=hand_empty_color, edgecolor='black', label='hand empty')
+]
+ax.legend(handles=legend_elements, loc='upper right', fontsize=8)
+
+# Set limits and hide axes
+ax.set_xlim(0, 10)
+ax.set_ylim(0, 10)
+ax.axis('off')
+
+# Save the figure
+plt.savefig('<PATH_REMOVED>')
+plt.show()
+Diagram Picture Path: <PATH_REMOVED>
+Cost: 24
+

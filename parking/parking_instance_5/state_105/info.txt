@@ -1,0 +1,8 @@
+Parent State ID: 76
+State Depth: 6
+Action Taken: (move-curb-to-curb car4 curb0 curb4)
+Action Reasoning: car0 needs to be clear so car5 can park behind it. First, move car4 to curb4, making curb0 clear.
+State Description: Curb_0 is empty (clear). Curb_1 contains car2, clear. Curb_2 contains car1, clear. Curb_3 contains car3, clear. Curb_4 contains car0, blocked, with car5 double parked behind it, clear. Car0 is parked and blocked in curb4. Car1 is parked in curb2, clear. Car2 is parked in curb1, clear. Car3 is parked in curb3, clear. Car4 is parked in curb4, clear. Car5 is double parked behind car0 in curb4, clear.
+Action Path: ['(move-car-to-curb car0 car4 curb4)', '(move-curb-to-car car5 curb3 car4)', '(move-curb-to-curb car3 curb2 curb3)', '(move-car-to-car car5 car4 car0)', '(move-car-to-curb car1 car2 curb2)', '(move-curb-to-curb car4 curb0 curb4)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: Curb4 is not clear, violating the precondition for moving car4 there.

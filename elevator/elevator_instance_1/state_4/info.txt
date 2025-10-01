@@ -1,0 +1,8 @@
+Parent State ID: 0
+State Depth: 1
+Action Taken: (board p1 fast0 n1 0 1)
+Action Reasoning: To efficiently use fast0, board passenger p1 since they are starting on floor 1 and need to remain there, while also making any subsequent use of fast0 more strategic.
+State Description: fast0: At floor 0, now headed to floor 1, with 1/2 passengers after p1 boards.fast1: At floor 3, empty, 0/2 passengers.slow0-0: At floor 2, empty, 0/1 passengers.p0: On floor 4, no movement yet.p1: Boarded on fast0 at floor 1, to be offloaded there after move.p2: On floor 3, no movement yet.p3: On floor 4, no movement yet.p4: On floor 2, no movement yet.p5: On floor 5, no movement yet.p6: On floor 2, no movement yet.
+Action Path: ['(board p1 fast0 n1 0 1)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: Elevator not at correct floor for boarding.

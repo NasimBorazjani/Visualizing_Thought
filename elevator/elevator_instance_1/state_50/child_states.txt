@@ -1,0 +1,11 @@
+Current State ID: 50
+Current State Description: - **fast0**: At floor 1 (n1), 0/2 passengers.- **fast1**: At floor 0 (n0), 1/2 passengers (p5 on board).- **slow0-0**: At floor 2 (n2), 0/1 passengers.- **p0**: On floor 4 (n4).- **p1**: On floor 1 (n1).- **p2**: On floor 5 (n5).- **p3**: On floor 4 (n4).- **p4**: On floor 2 (n2).- **p5**: On board fast1 at floor 0 (n0).- **p6**: On floor 2 (n2).
+
+Child State ID: 59
+Action Taken: (leave p5 fast1 n0 1 0)
+State Description: - **fast0**: At floor 1 (n1), 0/2 passengers.- **fast1**: At floor 0 (n0), 0/2 passengers.- **slow0-0**: At floor 2 (n2), 0/1 passengers.- **p0**: On floor 4 (n4).- **p1**: On floor 1 (n1).- **p2**: On floor 5 (n5).- **p3**: On floor 4 (n4).- **p4**: On floor 2 (n2).- **p5**: On floor 0 (n0).- **p6**: On floor 2 (n2).
+
+Child State ID: 60
+Action Taken: (board p6 slow0-0 n2 0 1)
+State Description: - fast0: At floor 1 (n1), 0/2 passengers.- fast1: At floor 0 (n0), 1/2 passengers, p5 on board.- slow0-0: At floor 2 (n2), 1/1 passengers, p6 on board.- p0: On floor 4 (n4).- p1: On floor 1 (n1).- p2: On floor 5 (n5).- p3: On floor 4 (n4).- p4: On floor 2 (n2).- p5: On board fast1 at floor 0 (n0).- p6: On board slow0-0 at floor 2 (n2).
+

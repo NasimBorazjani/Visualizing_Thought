@@ -1,0 +1,15 @@
+Current State ID: 69
+Current State Description: - fast0: Fast elevator at floor 3 (n3), 0/2 passengers, clear.- fast1: Fast elevator at floor 2 (n2), 0/2 passengers, clear.- slow0-0: Slow elevator at floor 1 (n1), 1/1 passengers, holding p4.- slow1-0: Slow elevator at floor 3 (n3), 0/1 passengers, clear.- p0: On floor 1 (n1), clear.- p1: On floor 3 (n3), clear.- p2: On floor 4 (n4), clear.- p3: On floor 4 (n4), clear.- p4: Onboard slow0-0 at floor 1 (n1).- p5: On floor 2 (n2), clear.
+
+Child State ID: 87
+Action Taken: move-up-fast(fast0, n3, n4)
+State Description: - fast0: Fast elevator at floor 4 (n4), 0/2 passengers, clear.- fast1: Fast elevator at floor 2 (n2), 0/2 passengers, clear.- slow0-0: Slow elevator at floor 1 (n1), 1/1 passengers, holding p4.- slow1-0: Slow elevator at floor 3 (n3), 0/1 passengers, clear.- p0: On floor 1 (n1), clear.- p1: On floor 3 (n3), clear.- p2: On floor 4 (n4), clear.- p3: On floor 4 (n4), clear.- p4: Onboard slow0-0 at floor 1 (n1).- p5: On floor 2 (n2), clear.
+
+Child State ID: 88
+Action Taken: move-down-fast(fast1, n2, n0)
+State Description: - fast0: Fast elevator at floor 3 (n3), 0/2 passengers, clear.- fast1: Fast elevator at floor 0 (n0), 0/2 passengers, clear.- slow0-0: Slow elevator at floor 1 (n1), 1/1 passengers, holding p4.- slow1-0: Slow elevator at floor 3 (n3), 0/1 passengers, clear.- p0: On floor 1 (n1), clear.- p1: On floor 3 (n3), clear.- p2: On floor 4 (n4), clear.- p3: On floor 4 (n4), clear.- p4: Onboard slow0-0 at floor 1 (n1).- p5: On floor 2 (n2), clear.
+
+Child State ID: 89
+Action Taken: move-up-slow(slow0-0, n1, n2)
+State Description: - fast0: Fast elevator at floor 3 (n3), 0/2 passengers, clear.- fast1: Fast elevator at floor 2 (n2), 0/2 passengers, clear.- slow0-0: Slow elevator now at floor 2 (n2), 1/1 passengers, holding p4.- slow1-0: Slow elevator at floor 3 (n3), 0/1 passengers, clear.- p0: On floor 1 (n1), clear.- p1: On floor 3 (n3), clear.- p2: On floor 4 (n4), clear.- p3: On floor 4 (n4), clear.- p4: Onboard slow0-0 at floor 2 (n2).- p5: On floor 2 (n2), clear.
+

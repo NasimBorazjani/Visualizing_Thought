@@ -1,0 +1,8 @@
+Parent State ID: 115
+State Depth: 14
+Action Taken: leave(p4, fast0, n3, 1, 0)
+Action Reasoning: Passenger p4 should be left on floor 3 since it is close to its destination with fast0.
+State Description: - Elevator fast0 is now on floor 1 (n1), empty, capacity 2.- Elevator fast1 remains on floor 2 (n2), empty, capacity 2.- Elevator slow0-0 is on floor 0 (n0), empty, capacity 1.- Elevator slow1-0 is on floor 2 (n2), empty, capacity 1.- Passenger p0 is on floor 0 (n0).- Passenger p1 is on floor 1 (n1).- Passenger p2 is on floor 2 (n2).- Passenger p3 is on floor 4 (n4).- Passenger p4 is on floor 3 (n3).- Passenger p5 is on floor 2 (n2).
+Action Path: ['board(p0, slow0-0, n1, 0, 1)', 'move-down-slow(slow0-0, n1, n0)', 'leave(p0, slow0-0, n0, 1, 0)', 'board(p5, slow1-0, n3, 0, 1)', 'move-down-slow(slow1-0, n3, n2)', 'leave(p5, slow1-0, n2, 1, 0)', 'move-up-fast(fast1, n3, n4)', 'board(p2, fast1, n4, 0, 1)', 'move-down-fast(fast1, n4, n2)', 'leave(p2, fast1, n2, 1, 0)', 'move-up-fast(fast0, n0, n4)', 'move-down-fast(fast0, n4, n1)', 'board(p4, fast0, n1, 0, 1)', 'leave(p4, fast0, n3, 1, 0)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: 

@@ -1,0 +1,11 @@
+Current State ID: 106
+Current State Description: - Shot1: Contains cocktail1, on the table, not clean, not empty.- Shot2: Clean, empty, on the table.- Shot3: Empty, held by left hand, not clean.- Shaker1: Contains ingredient1 and ingredient2, not clean, not empty, fill level l2, on the table, unshaken.- Dispenser1: Contains ingredient1 (red).- Dispenser2: Contains ingredient2 (blue).- Left hand: Holding empty shot3.- Right hand: Empty.- Cocktail1: Defined by mixing ingredient2 and ingredient1, now in shot1.- Cocktail2: Defined by mixing ingredient1 and ingredient2.
+
+Child State ID: 112
+Action Taken: leave(left, shot3)
+State Description: - Shot1: Contains cocktail1, on the table, not clean, not empty.- Shot2: Clean, empty, on the table.- Shot3: Empty, on the table, not clean.- Shaker1: Contains ingredient1 and ingredient2, not clean, not empty, fill level l2, on the table, unshaken.- Dispenser1: Contains ingredient1 (red).- Dispenser2: Contains ingredient2 (blue).- Left hand: Empty.- Right hand: Empty.- Cocktail1: Defined by mixing ingredient2 and ingredient1, now in shot1.- Cocktail2: Defined by mixing ingredient1 and ingredient2.
+
+Child State ID: 113
+Action Taken: leave(left, shot3)
+State Description: - Shot1: Contains cocktail1, on the table, not clean, not empty.- Shot2: Clean, empty, on the table.- Shot3: Empty, clean, on the table.- Shaker1: Contains ingredient1 and ingredient2, not clean, not empty, fill level l2, unshaken.- Dispenser1: Contains ingredient1 (red).- Dispenser2: Contains ingredient2 (blue).- Left hand: Empty.- Right hand: Empty.- Cocktail1: Defined by mixing ingredient2 and ingredient1, now in shot1.- Cocktail2: Defined by mixing ingredient1 and ingredient2.
+

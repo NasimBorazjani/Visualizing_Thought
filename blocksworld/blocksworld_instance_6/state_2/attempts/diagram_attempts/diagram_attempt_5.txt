@@ -1,0 +1,8 @@
+Attempt Number: 5
+Error Message: Block d should support block a, and block c should support both block d and block a.
+
+Diagram Encoding:
+(text/identifier: block_a, shape: rectangle, size: medium, position: on block_c, status: clear)(text/identifier: block_b, shape: rectangle, size: medium, position: on table, status: supports block_c)(text/identifier: block_c, shape: rectangle, size: medium, position: on block_b, status: supports block_d)(text/identifier: block_d, shape: rectangle, size: medium, position: on block_c, status: clear)(text/identifier: table, shape: large rectangle, size: covers all blocks, position: bottom-most, status: supports block_b)(text/identifier: hand, shape: oval, size: small, position: above all, status: empty)
+
+Diagram Code:
+None

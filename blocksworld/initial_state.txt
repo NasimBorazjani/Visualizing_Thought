@@ -1,0 +1,1 @@
+There are five blocks: a, b, c, d, and e. Block a is on the table, block b is on the table, and block e is on the table. Block d is on top of block a, and block c is on top of block b. Block d, block e, and block c are clear, meaning there are no blocks on top of them. The hand is empty.

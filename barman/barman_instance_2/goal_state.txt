@@ -1,0 +1,1 @@
+Shot1 contains cocktail2, which is made by mixing ingredient2 and ingredient1. Shot2 contains cocktail1, which is made by mixing ingredient2 and ingredient1.

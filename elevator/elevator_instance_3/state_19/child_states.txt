@@ -1,0 +1,15 @@
+Current State ID: 19
+Current State Description: - Elevator fast0 is now at floor 1 (n1), empty with a maximum capacity of 2.- Elevator fast1 remains at floor 3 (n3), empty with a maximum capacity of 2.- Elevator slow0-0 stays at floor 0 (n0), empty with a maximum capacity of 1.- Elevator slow1-0 stays at floor 3 (n3), empty with a maximum capacity of 1.- Passenger p0 is still on floor 0 (n0).- Passenger p1 remains on floor 1 (n1).- Passenger p2 is on floor 4 (n4).- Passenger p3 remains on floor 4 (n4).- Passenger p4 is on floor 1 (n1).- Passenger p5 is still on floor 3 (n3).
+
+Child State ID: 34
+Action Taken: board(p1, fast0, n1, 0, 1)
+State Description: - Elevator fast0 is now on floor 1 (n1), with 1 passenger (p1) and a maximum capacity of 2.- Elevator fast1 remains on floor 3 (n3), empty with a maximum capacity of 2.- Elevator slow0-0 stays on floor 0 (n0), empty with a maximum capacity of 1.- Elevator slow1-0 stays on floor 3 (n3), empty with a maximum capacity of 1.- Passenger p0 is still on floor 0 (n0).- Passenger p1 is onboard fast0.- Passenger p2 is on floor 4 (n4).- Passenger p3 remains on floor 4 (n4).- Passenger p4 is on floor 1 (n1).- Passenger p5 is still on floor 3 (n3).
+
+Child State ID: 35
+Action Taken: move-up-fast(fast0, n1, n4)
+State Description: - Elevator fast0 is now at floor 4 (n4), empty with a maximum capacity of 2.- Elevator fast1 remains at floor 3 (n3), empty with a maximum capacity of 2.- Elevator slow0-0 stays at floor 0 (n0), empty with a maximum capacity of 1.- Elevator slow1-0 stays at floor 3 (n3), empty with a maximum capacity of 1.- Passenger p0 is still on floor 0 (n0).- Passenger p1 remains on floor 1 (n1).- Passenger p2 is on floor 4 (n4).- Passenger p3 remains on floor 4 (n4).- Passenger p4 is on floor 1 (n1).- Passenger p5 is still on floor 3 (n3).
+
+Child State ID: 36
+Action Taken: move-up-fast(fast0, n1, n3)
+State Description: - Elevator fast0 is now at floor 3 (n3), empty with a maximum capacity of 2.- Elevator fast1 remains at floor 3 (n3), empty with a maximum capacity of 2.- Elevator slow0-0 stays at floor 0 (n0), empty with a maximum capacity of 1.- Elevator slow1-0 stays at floor 3 (n3), empty with a maximum capacity of 1.- Passenger p0 is still on floor 0 (n0).- Passenger p1 remains on floor 1 (n1).- Passenger p2 is on floor 4 (n4).- Passenger p3 remains on floor 4 (n4).- Passenger p4 is on floor 1 (n1).- Passenger p5 is still on floor 3 (n3).
+

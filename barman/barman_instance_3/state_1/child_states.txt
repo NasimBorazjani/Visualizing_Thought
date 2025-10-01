@@ -1,0 +1,7 @@
+Current State ID: 1
+Current State Description: - shot_1: clean, empty, on the table to the left- shot_2: clean, empty, on the table in the center- shot_3: clean, empty, held by left hand- shaker_1: clean, empty, at fill level l0, on the table below the shots- dispenser_1: contains ingredient1 (color: red), above shot_1- dispenser_2: contains ingredient2 (color: blue), above shot_3- left_hand: holding shot3- right_hand: empty- cocktail_1: defined by mixing ingredient1 and ingredient2- cocktail_2: defined by mixing ingredient1 and ingredient2
+
+Child State ID: 3
+Action Taken: fill-shot(shot3, ingredient1, left, right, dispenser1)
+State Description: - shot_1: clean, empty, on the table to the left- shot_2: clean, empty, on the table in the center- shot_3: contains ingredient1, used, held by left hand- shaker_1: clean, empty, at fill level l0, on the table below the shots- dispenser_1: contains ingredient1 (color: red), above shot_1- dispenser_2: contains ingredient2 (color: blue), above shot_3- left_hand: holding shot3- right_hand: empty- cocktail_1: defined by mixing ingredient1 and ingredient2- cocktail_2: defined by mixing ingredient1 and ingredient2
+

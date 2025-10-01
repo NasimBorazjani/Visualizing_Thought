@@ -1,0 +1,7 @@
+Current State ID: 13
+Current State Description: - Fast0 is at floor 0 with 0 passengers (max capacity 2).- Fast1 is at floor 2 with 0 passengers (max capacity 2).- Slow0-0 is at floor 1 with 0 passengers (max capacity 1).- Slow1-0 is at floor 3 with 0 passengers (max capacity 1).- Passenger p0 is on floor 1.- Passenger p1 is on floor 1.- Passenger p2 is on floor 4.- Passenger p3 is on floor 4.- Passenger p4 is on floor 1.- Passenger p5 is on floor 2.- Travel cost is 4 units.
+
+Child State ID: 28
+Action Taken: move-up-fast(fast0, n0, n1)
+State Description: - Fast0 is at floor 1 with 0 passengers (max capacity 2).- Fast1 is at floor 2 with 0 passengers (max capacity 2).- Slow0-0 is at floor 1 with 0 passengers (max capacity 1).- Slow1-0 is at floor 3 with 0 passengers (max capacity 1).- Passenger p0 is on floor 1.- Passenger p1 is on floor 1.- Passenger p2 is on floor 4.- Passenger p3 is on floor 4.- Passenger p4 is on floor 1.- Passenger p5 is on floor 2.- Travel cost is 8 units.
+

@@ -1,0 +1,988 @@
+getting diagram of initial state
+getting diagram of goal state
+Expanding nodes at depth 0
+Expanding state 0
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 1
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 1
+successfully verified the action of new state 1 with the path: The last action `move_l_down(rightl0, f2-0f, f3-0f, f3-1f, f4-0f, f4-1f)` is valid because all preconditions are satisfied, and the effects are correctly reflected in the current state. The current state's natural language description and visualization accurately represent the state after the action, and the action moves us closer to the goal state by clearing row 2.
+attempt number 2 for getting child states (temp = 0.25)
+created the 2th child state (temp = 0.25)
+Getting diagram of state 2
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f2-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 2 is invalid: Precondition violation: f2-0f is not clear.
+attempt number 3 for getting child states (temp = 0.5)
+created the 2th child state (temp = 0.5)
+Getting diagram of state 3
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Positions f0-1f and f0-3f are not adjacent.
+Reached maximum attempts without a fully valid diagram.
+Child state 3 is invalid: Positions f0-1f and f0-3f are not adjacent.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 4
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f2-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 4 is invalid: Precondition violation: f2-0f is not clear.
+Number of valid nodes at depth 1 (1) ≤ beam width (4), skipping ranking/pruning.
+Expanding nodes at depth 1
+Expanding state 1
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 5
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 5
+successfully verified the action of new state 5 with the path: The last action `move_two(straight0, f0-0f, f1-0f, f2-0f)` is valid as all preconditions are satisfied, and the effects are correctly updated in the current state. The natural language description, diagram encoding, and visualization of the current state are accurate and consistent with the sequence of actions taken. The action logically progresses towards the goal state by moving pieces downward.
+attempt number 2 for getting child states (temp = 0.25)
+new action not unique
+attempt number 3 for getting child states (temp = 0.5)
+created the 2th child state (temp = 0.5)
+Getting diagram of state 6
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f2-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 6 is invalid: Precondition violation: f2-2f is not clear.
+attempt number 4 for getting child states (temp = 0.75)
+new action not unique
+Number of valid nodes at depth 2 (1) ≤ beam width (4), skipping ranking/pruning.
+Expanding nodes at depth 2
+Expanding state 5
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 7
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violated: f2-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 7 is invalid: Precondition violated: f2-2f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 8
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 8
+State 8 failed the action path verification test: The last action `move_square(square0, f0-1f, f1-3f)` is invalid because the precondition that f0-1f and f1-3f must be adjacent is not satisfied. The current state's natural language description and visualization are accurate, but the action itself is not valid.
+attempt number 3 for getting child states (temp = 0.5)
+created the 1th child state (temp = 0.5)
+Getting diagram of state 9
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f2-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 9 is invalid: Precondition violation: f2-2f is not clear.
+attempt number 4 for getting child states (temp = 0.75)
+created the 1th child state (temp = 0.75)
+Getting diagram of state 10
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: The precondition of adjacency between f0-1f and f1-3f is violated.
+Reached maximum attempts without a fully valid diagram.
+Child state 10 is invalid: The precondition of adjacency between f0-1f and f1-3f is violated.
+Number of valid nodes at depth 3 (0) ≤ beam width (4), skipping ranking/pruning.
+No nodes in open_list, resuming search from last valid nodes at depth 2
+Expanding nodes at depth 2
+Expanding state 5
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 11
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violated: f2-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 11 is invalid: Precondition violated: f2-2f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 12
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: f0-1f and f1-3f are not adjacent, violating the precondition.
+Reached maximum attempts without a fully valid diagram.
+Child state 12 is invalid: f0-1f and f1-3f are not adjacent, violating the precondition.
+attempt number 3 for getting child states (temp = 0.5)
+created the 1th child state (temp = 0.5)
+Getting diagram of state 13
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 13
+successfully verified the action of new state 13 with the path: The last action `move_square(square0, f0-1f, f0-0f)` is valid because all preconditions are satisfied: f0-0f was clear, square0 was at f0-1f, and the positions are adjacent. The effects are correctly updated in the current state. The natural language description, diagram encoding, and visualization of the current state are accurate and consistent with the sequence of actions taken.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 14
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 14
+successfully verified the action of new state 14 with the path: The last action `move_two(straight2, f1-1f, f2-1f, f3-1f)` is valid as all preconditions are satisfied, and the effects are correctly reflected in the current state. The current state's natural language description, diagram encoding, and visualization are accurate and consistent with the actions taken from the initial state.
+Number of valid nodes at depth 3 (2) ≤ beam width (4), skipping ranking/pruning.
+Expanding nodes at depth 3
+Expanding state 13
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 15
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: f3-0f is occupied by rightl0, violating preconditions for move_two.
+Reached maximum attempts without a fully valid diagram.
+Child state 15 is invalid: f3-0f is occupied by rightl0, violating preconditions for move_two.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 16
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 16
+successfully verified the action of new state 16 with the path: The last action `move_two(straight2, f1-1f, f2-1f, f3-1f)` is valid as all preconditions are satisfied, and the effects are correctly reflected in the current state. The natural language description, diagram encoding, and visualization of the current state are accurate and consistent with the sequence of actions taken.
+attempt number 3 for getting child states (temp = 0.5)
+created the 2th child state (temp = 0.5)
+Getting diagram of state 17
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violated: f2-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 17 is invalid: Precondition violated: f2-2f is not clear.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 18
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 18
+successfully verified the action of new state 18 with the path: The last action `move_square(square0, f0-0f, f0-1f)` is valid because all preconditions are satisfied: f0-1f is clear, square0 occupies f0-0f, and f0-0f and f0-1f are adjacent. The effects are correctly updated in the current state's description and visualization. The action does not directly achieve the goal but is a valid step in the process. The current state's natural language description and visualization are accurate and consistent with the actions taken.
+Expanding state 14
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 19
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: f2-2f is not clear, violating precondition for move_two.
+Reached maximum attempts without a fully valid diagram.
+Child state 19 is invalid: f2-2f is not clear, violating precondition for move_two.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 20
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 20
+successfully verified the action of new state 20 with the path: The last action `move_square(square1, f2-2f, f3-2f)` is valid because all preconditions are satisfied: f3-2f is clear, square1 occupies f2-2f, and f2-2f and f3-2f are adjacent. The effects are correctly updated in the current state, moving us closer to the goal of clearing rows 0, 1, and 2. The natural language description, diagram encoding, and visualization of the current state are accurate and consistent with the sequence of actions taken.
+attempt number 3 for getting child states (temp = 0.5)
+created the 2th child state (temp = 0.5)
+Getting diagram of state 21
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: f2-2f is not clear, violating preconditions.
+Reached maximum attempts without a fully valid diagram.
+Child state 21 is invalid: f2-2f is not clear, violating preconditions.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 22
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 22
+successfully verified the action of new state 22 with the path: The last action `move_square(square0, f0-1f, f1-1f)` is valid because all preconditions are satisfied, and the effects are correctly reflected in the current state. The natural language description, diagram encoding, and visualization accurately represent the state after the sequence of actions. The action logically progresses towards the goal state by moving pieces downward.
+Number of valid nodes at depth 4 (4) ≤ beam width (4), skipping ranking/pruning.
+Expanding nodes at depth 4
+Expanding state 16
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 23
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: f3-0f is not clear, violating precondition for move_two.
+Reached maximum attempts without a fully valid diagram.
+Child state 23 is invalid: f3-0f is not clear, violating precondition for move_two.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 24
+[Attempt 1] Generating diagram encoding
+Encoding invalid: square1 incorrectly occupies f2-2f in the child state.
+[Attempt 2] Generating diagram encoding
+Encoding invalid: Overlap between straight1 and square1 in the child state.
+[Attempt 3] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 4] Generating diagram code
+Diagram test failed: Precondition violation: f2-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 24 is invalid: Precondition violation: f2-2f is not clear.
+attempt number 3 for getting child states (temp = 0.5)
+created the 1th child state (temp = 0.5)
+Getting diagram of state 25
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 25
+successfully verified the action of new state 25 with the path: The last action `move_square(square1, f2-2f, f3-2f)` is valid because all preconditions are satisfied, and the effects are correctly reflected in the current state. The current state's natural language description and visualization accurately represent the sequence of actions taken, and the action moves us closer to the goal state by clearing part of row 2.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 26
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: The positions f0-0f and f1-1f are not adjacent, violating the precondition.
+Reached maximum attempts without a fully valid diagram.
+Child state 26 is invalid: The positions f0-0f and f1-1f are not adjacent, violating the precondition.
+Expanding state 18
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 27
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 27 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 28
+[Attempt 1] Generating diagram encoding
+Encoding invalid: square1 overlaps with straight1 in the child state.
+[Attempt 2] Generating diagram encoding
+Encoding invalid: square1 is incorrectly positioned in the child state.
+[Attempt 3] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 4] Generating diagram code
+Diagram test failed: Precondition violated: f2-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 28 is invalid: Precondition violated: f2-2f is not clear.
+attempt number 3 for getting child states (temp = 0.5)
+created the 1th child state (temp = 0.5)
+Getting diagram of state 29
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: The action violates preconditions by moving `straight0` to an occupied position (f3-0f).
+Reached maximum attempts without a fully valid diagram.
+Child state 29 is invalid: The action violates preconditions by moving `straight0` to an occupied position (f3-0f).
+attempt number 4 for getting child states (temp = 0.75)
+created the 1th child state (temp = 0.75)
+Getting diagram of state 30
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 30
+successfully verified the action of new state 30 with the path: The last action `move_two(straight1, f0-2f, f1-2f, f2-3f)` is valid because all preconditions are satisfied, and the effects are correctly applied in the current state. The current state's natural language description and visualization accurately reflect the sequence of actions taken, and all objects from the initial state are present. The action moves a piece from row 0, aligning with the goal of clearing the top rows.
+Expanding state 20
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 31
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 31
+successfully verified the action of new state 31 with the path: The last action `move_two(straight1, f0-2f, f1-2f, f2-2f)` is valid because all preconditions are satisfied in the parent state, and the effects are correctly reflected in the current state. The action moves us closer to the goal state by clearing part of row 0. The natural language description and visualization of the current state are accurate and consistent with the sequence of actions taken.
+attempt number 2 for getting child states (temp = 0.25)
+new action not unique
+attempt number 3 for getting child states (temp = 0.5)
+new action not unique
+attempt number 4 for getting child states (temp = 0.75)
+new action not unique
+Expanding state 22
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 32
+[Attempt 1] Generating diagram encoding
+Encoding invalid: straight1 overlaps with square1 at position f2-2f.
+[Attempt 2] Generating diagram encoding
+Encoding invalid: square1 is incorrectly placed in the child state.
+[Attempt 3] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 4] Generating diagram code
+Diagram test failed: Precondition violated: f2-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 32 is invalid: Precondition violated: f2-2f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 33
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 33
+successfully verified the action of new state 33 with the path: The last action `move_two(straight1, f0-2f, f1-2f, f2-3f)` is valid because all preconditions are satisfied in the parent state, and the effects are correctly updated in the current state. The current state's natural language description, diagram encoding, and visualization are accurate and consistent with the sequence of actions taken from the initial state.
+attempt number 3 for getting child states (temp = 0.5)
+created the 2th child state (temp = 0.5)
+Getting diagram of state 34
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f2-1f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 34 is invalid: Precondition violation: f2-1f is not clear.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 35
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violated: f2-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 35 is invalid: Precondition violated: f2-2f is not clear.
+Number of valid nodes at depth 5 (4) ≤ beam width (4), skipping ranking/pruning.
+Expanding nodes at depth 5
+Expanding state 25
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 36
+[Attempt 1] Generating diagram encoding
+Encoding invalid: straight0 overlaps with rightl0 in the child state.
+[Attempt 2] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 3] Generating diagram code
+Diagram test failed: Precondition violated: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 36 is invalid: Precondition violated: f3-0f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 37
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 37
+successfully verified the action of new state 37 with the path: The last action `move_two(straight1, f0-2f, f1-2f, f2-2f)` is valid as all preconditions are met, and the effects are correctly applied. The current state's natural language description and visualization accurately reflect the sequence of actions taken, and all objects from the initial state are present and correctly positioned.
+attempt number 3 for getting child states (temp = 0.5)
+created the 2th child state (temp = 0.5)
+Getting diagram of state 38
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 38 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 39
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 39 is invalid: Precondition violation: f3-0f is not clear.
+Expanding state 30
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 40
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 40 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 41
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: 
+Reached maximum attempts without a fully valid diagram.
+Child state 41 is invalid: 
+attempt number 3 for getting child states (temp = 0.5)
+created the 1th child state (temp = 0.5)
+Getting diagram of state 42
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 42
+State 42 failed the action path verification test: The last action `move_square(square0, f0-0f, f0-1f)` is invalid because the preconditions are not met: f0-1f is not clear, and `square0` does not occupy f0-0f in the parent state. The current state's description and visualization are inaccurate as they incorrectly show `square0` at f0-0f.
+attempt number 4 for getting child states (temp = 0.75)
+created the 1th child state (temp = 0.75)
+Getting diagram of state 43
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 43
+successfully verified the action of new state 43 with the path: The last action `move_two(straight2, f1-1f, f2-1f, f3-2f)` is valid because all preconditions are satisfied, and the effects are correctly applied in the current state. The action helps progress towards the goal state by clearing row 1. The natural language description and visualization of the current state accurately reflect the sequence of actions taken.
+Expanding state 31
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 44
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 44 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 45
+[Attempt 1] Generating diagram encoding
+Encoding invalid: square1 should be clear in the child state but is marked as occupied.
+[Attempt 2] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 3] Generating diagram code
+Diagram test failed: f3-2f is not clear, violating the precondition for moving straight1.
+Reached maximum attempts without a fully valid diagram.
+Child state 45 is invalid: f3-2f is not clear, violating the precondition for moving straight1.
+attempt number 3 for getting child states (temp = 0.5)
+created the 1th child state (temp = 0.5)
+Getting diagram of state 46
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 46
+successfully verified the action of new state 46 with the path: The last action `move_square(square0, f0-1f, f1-1f)` is valid because all preconditions are satisfied: f1-1f is clear, square0 occupies f0-1f, and f0-1f and f1-1f are adjacent. The effects are correctly reflected in the current state, where f0-1f is clear and f1-1f is occupied by square0. The current state's description and visualization accurately represent the sequence of actions taken, and all objects from the initial state are present. The action is logical for achieving the goal state as it moves square0 closer to the lower rows, aiding in clearing the top rows.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 47
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 47 is invalid: Precondition violation: f3-0f is not clear.
+Expanding state 33
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 48
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 48 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 49
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 49
+successfully verified the action of new state 49 with the path: The last action `move_two(straight1, f1-2f, f2-3f, f3-2f)` is valid as all preconditions are satisfied in the parent state, and the effects are correctly updated in the current state. The natural language description, diagram encoding, and visualization of the current state accurately reflect the sequence of actions taken, and the action logically progresses towards the goal state.
+attempt number 3 for getting child states (temp = 0.5)
+created the 2th child state (temp = 0.5)
+Getting diagram of state 50
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: The positions f2-0f and f3-2f are not adjacent, violating the precondition.
+Reached maximum attempts without a fully valid diagram.
+Child state 50 is invalid: The positions f2-0f and f3-2f are not adjacent, violating the precondition.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 51
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 51 is invalid: Precondition violation: f3-0f is not clear.
+Number of valid nodes at depth 6 (4) ≤ beam width (4), skipping ranking/pruning.
+Expanding nodes at depth 6
+Expanding state 37
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 52
+[Attempt 1] Generating diagram encoding
+Encoding invalid: The "rightl0" and "straight0" pieces overlap in the child state, violating the problem constraints. The "straight0" piece should not occupy positions f3-0f and f4-0f as they are already occupied by "rightl0".
+[Attempt 2] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 3] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 52 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 53
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 53 is invalid: Precondition violation: f3-2f is not clear.
+attempt number 3 for getting child states (temp = 0.5)
+created the 1th child state (temp = 0.5)
+Getting diagram of state 54
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Action does not contribute to clearing the top three rows.
+Reached maximum attempts without a fully valid diagram.
+Child state 54 is invalid: Action does not contribute to clearing the top three rows.
+attempt number 4 for getting child states (temp = 0.75)
+created the 1th child state (temp = 0.75)
+Getting diagram of state 55
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f1-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 55 is invalid: Precondition violation: f1-0f is not clear.
+Expanding state 43
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 56
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 56 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 57
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 57
+successfully verified the action of new state 57 with the path: The last action `move_square(square0, f0-1f, f1-1f)` is valid because all preconditions are satisfied, and the effects are correctly applied in the current state. The natural language description, diagram encoding, and visualization of the current state are accurate and consistent with the sequence of actions taken. The action, while not directly clearing rows 0, 1, and 2, may be part of a strategy to eventually achieve the goal state.
+attempt number 3 for getting child states (temp = 0.5)
+created the 2th child state (temp = 0.5)
+Getting diagram of state 58
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 58 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 59
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 59
+successfully verified the action of new state 59 with the path: The last action `move_two(straight0, f1-0f, f2-0f, f3-1f)` is valid because all preconditions are satisfied, and the effects are correctly reflected in the current state. The action logically moves a piece downward, aligning with the goal of clearing the top rows. The current state's natural language description and visualization accurately represent the effects of the actions taken from the initial state.
+Expanding state 46
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 60
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violated: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 60 is invalid: Precondition violated: f3-0f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 61
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violated: f3-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 61 is invalid: Precondition violated: f3-2f is not clear.
+attempt number 3 for getting child states (temp = 0.5)
+created the 1th child state (temp = 0.5)
+Getting diagram of state 62
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 62
+successfully verified the action of new state 62 with the path: The last action `move_square(square1, f3-2f, f4-2f)` is valid because all preconditions are satisfied: `f4-2f` is clear, `square1` occupies `f3-2f`, and the positions are adjacent. The effects are correctly reflected in the current state, with `f3-2f` becoming clear and `f4-2f` occupied by `square1`. The current state's description and visualization accurately represent the sequence of actions taken from the initial state.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 63
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 63 is invalid: Precondition violation: f3-2f is not clear.
+Expanding state 49
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 64
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 64
+State 64 failed the action path verification test: The last action `move_two(straight0, f1-0f, f2-0f, f3-0f)` is invalid because the precondition that f3-0f must be clear is not satisfied. The current state's description and visualization should reflect the parent state, as the invalid action should not have been executed.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 65
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear for `straight0` to move.
+Reached maximum attempts without a fully valid diagram.
+Child state 65 is invalid: Precondition violation: f3-0f is not clear for `straight0` to move.
+attempt number 3 for getting child states (temp = 0.5)
+created the 1th child state (temp = 0.5)
+Getting diagram of state 66
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 66
+successfully verified the action of new state 66 with the path: The last action `move_square(square1, f2-2f, f3-3f)` is valid because all preconditions are satisfied: f3-3f is clear, `square1` occupies f2-2f, and the positions are adjacent. The effects are correctly applied, with f2-2f becoming clear and f3-3f occupied by `square1`. The current state's description and visualization accurately reflect the sequence of actions taken, and the action moves us closer to the goal state by clearing row 2.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 67
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Position f2-1f is not clear; precondition violated.
+Reached maximum attempts without a fully valid diagram.
+Child state 67 is invalid: Position f2-1f is not clear; precondition violated.
+Number of valid nodes at depth 7 (4) ≤ beam width (4), skipping ranking/pruning.
+Expanding nodes at depth 7
+Expanding state 57
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 68
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 68 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 69
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-1f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 69 is invalid: Precondition violation: f3-1f is not clear.
+attempt number 3 for getting child states (temp = 0.5)
+created the 1th child state (temp = 0.5)
+Getting diagram of state 70
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 70 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 4 for getting child states (temp = 0.75)
+created the 1th child state (temp = 0.75)
+Getting diagram of state 71
+[Attempt 1] Generating diagram encoding
+Encoding invalid: Overlap error: "straight0" and "square0" both occupy position f1-1f.
+[Attempt 2] Generating diagram encoding
+Encoding invalid: square0 is incorrectly positioned in the child state.
+[Attempt 3] Generating diagram encoding
+Encoding invalid: Overlap error with straight0 and square0 in the child state.
+[Attempt 4] Generating diagram encoding
+Encoding invalid: 
+[Attempt 5] Generating diagram code
+Diagram test failed: Precondition violation: f1-1f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 71 is invalid: Precondition violation: f1-1f is not clear.
+Expanding state 59
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 72
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violated: f4-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 72 is invalid: Precondition violated: f4-0f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 73
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 73
+successfully verified the action of new state 73 with the path: The last action `move_two(straight1, f1-2f, f2-3f, f3-3f)` is valid as all preconditions are satisfied, and the effects are correctly applied in the current state. The natural language description, diagram encoding, and visualization of the current state are accurate and consistent with the sequence of actions taken. The action logically progresses towards the goal state by moving pieces downward to clear the top rows.
+attempt number 3 for getting child states (temp = 0.5)
+created the 2th child state (temp = 0.5)
+Getting diagram of state 74
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 74
+successfully verified the action of new state 74 with the path: The last action `move_square(square1, f2-2f, f3-3f)` is valid as all preconditions are met, and the effects are correctly updated in the current state. The action moves us closer to the goal state by clearing a position in row 2. The natural language description, diagram encoding, and visualization of the current state are all accurate and consistent with the sequence of actions taken.
+attempt number 4 for getting child states (temp = 0.75)
+created the 3th child state (temp = 0.75)
+Getting diagram of state 75
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 75
+successfully verified the action of new state 75 with the path: The last action `move_square(square0, f0-1f, f1-1f)` is valid as all preconditions are met, and the effects are correctly reflected in the current state. The natural language description, diagram encoding, and visualization of the current state are accurate and consistent with the sequence of actions taken. The action, while not directly clearing rows 0, 1, and 2, is a step towards potentially achieving the goal state.
+Expanding state 62
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 76
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 76
+State 76 failed the action path verification test: The last action `move_two(straight0, f1-0f, f2-0f, f3-0f)` is invalid because the precondition that f3-0f must be clear is not satisfied. The current state's natural language description and visualization are inaccurate as they reflect the effects of an invalid action.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 77
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 77 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 3 for getting child states (temp = 0.5)
+created the 1th child state (temp = 0.5)
+Getting diagram of state 78
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 78
+successfully verified the action of new state 78 with the path: The last action `move_l_down(rightl0, f3-0f, f4-0f, f4-1f, f5-0f, f5-1f)` is valid as all preconditions are satisfied, and the effects are correctly updated in the current state. The natural language description, diagram encoding, and visualization accurately reflect the state after the sequence of actions. The action logically progresses towards the goal state by moving pieces downward to clear the top rows.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 79
+[Attempt 1] Generating diagram encoding
+Encoding invalid: rightl0 is incorrectly updated in the child state.
+[Attempt 2] Generating diagram encoding
+Encoding invalid: rightl0 overlaps with straight0 in the child state encoding.
+[Attempt 3] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 4] Generating diagram code
+Diagram test failed: Precondition violated: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 79 is invalid: Precondition violated: f3-0f is not clear.
+Expanding state 66
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 80
+[Attempt 1] Generating diagram encoding
+Encoding invalid: Overlap between rightl0 and straight0 in the child state.
+[Attempt 2] Generating diagram encoding
+Encoding invalid: straight0 overlaps with rightl0 and straight2 in the child state.
+[Attempt 3] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 4] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 80 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 81
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 81
+successfully verified the action of new state 81 with the path: The last action `move_square(square0, f1-1f, f2-2f)` is valid because all preconditions are satisfied: f2-2f is clear, square0 occupies f1-1f, and f1-1f and f2-2f are adjacent. The effects of the action are correctly reflected in the current state's description and visualization. The action moves us closer to the goal state by clearing a position in row 1. The current state's natural language description, diagram encoding, and visualization are accurate and consistent with the actions taken.
+attempt number 3 for getting child states (temp = 0.5)
+created the 2th child state (temp = 0.5)
+Getting diagram of state 82
+[Attempt 1] Generating diagram encoding
+Encoding invalid: straight0 overlaps with rightl0 in the child state.
+[Attempt 2] Generating diagram encoding
+Encoding invalid: straight0 position is incorrect in the child state.
+[Attempt 3] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 4] Generating diagram code
+Successfully generated & tested diagram for state 82
+Reached maximum attempts without a fully valid diagram.
+Child state 82 is invalid: None
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 83
+[Attempt 1] Generating diagram encoding
+Encoding invalid: straight0 overlaps with rightl0 in the child state.
+[Attempt 2] Generating diagram encoding
+Encoding invalid: Overlap between straight0 and rightl0 in the child state.
+[Attempt 3] Generating diagram encoding
+Encoding invalid: straight0 position is incorrect, causing overlap with rightl0.
+[Attempt 4] Generating diagram encoding
+Encoding invalid: Overlap between straight0 and rightl0 at positions f3-0f and f4-0f.
+[Attempt 5] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 83 is invalid: Precondition violation: f3-0f is not clear.
+Number of valid nodes at depth 8 (5) exceeds beam width (4) -> ranking...
+Expanding nodes at depth 8
+Expanding state 73
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 84
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 84
+successfully verified the action of new state 84 with the path: The last action `move_square(square0, f0-1f, f1-1f)` is valid because all preconditions are satisfied, and the effects are correctly applied in the current state. The current state's natural language description, diagram encoding, and visualization accurately reflect the sequence of actions taken from the initial state.
+attempt number 2 for getting child states (temp = 0.25)
+new action not unique
+attempt number 3 for getting child states (temp = 0.5)
+new action not unique
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 85
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f4-1f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 85 is invalid: Precondition violation: f4-1f is not clear.
+Expanding state 81
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 86
+[Attempt 1] Generating diagram encoding
+Encoding invalid: straight0 is incorrectly positioned, causing overlap with rightl0 and straight2.
+[Attempt 2] Generating diagram encoding
+Encoding invalid: straight0's position overlaps with rightl0 and straight2 in the child state.
+[Attempt 3] Generating diagram encoding
+Encoding invalid: straight0 overlaps with rightl0 and straight2 in the child state.
+[Attempt 4] Generating diagram encoding
+Encoding invalid: straight0 overlaps with rightl0 at f3-0f.
+[Attempt 5] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 86 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 87
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 87
+successfully verified the action of new state 87 with the path: The last action `move_l_down(rightl0, f3-0f, f4-0f, f4-1f, f5-0f, f5-1f)` is valid because all preconditions are satisfied in the parent state, and the effects are correctly reflected in the current state. The action helps progress towards the goal by clearing row 3. The natural language description and visualization of the current state are accurate and consistent with the sequence of actions taken.
+attempt number 3 for getting child states (temp = 0.5)
+created the 2th child state (temp = 0.5)
+Getting diagram of state 88
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-0f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 88 is invalid: Precondition violation: f3-0f is not clear.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 89
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-1f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 89 is invalid: Precondition violation: f3-1f is not clear.
+Expanding state 74
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 90
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 90
+State 90 failed the action path verification test: The last action `move_two(straight1, f1-2f, f2-3f, f2-2f)` is valid in terms of preconditions and effects, but it does not logically progress towards the goal state of clearing rows 0, 1, and 2. The current state's description and visualization are accurate, but the action does not help achieve the goal.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 91
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 91
+successfully verified the action of new state 91 with the path: The last action `move_square(square0, f0-1f, f1-1f)` is valid as all preconditions are satisfied, and the effects are correctly reflected in the current state. The natural language description, diagram encoding, and visualization of the current state are accurate and consistent with the actions taken from the initial state. The action logically progresses towards the goal state by moving pieces downward to clear the top rows.
+attempt number 3 for getting child states (temp = 0.5)
+created the 2th child state (temp = 0.5)
+Getting diagram of state 92
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f3-3f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 92 is invalid: Precondition violation: f3-3f is not clear.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 93
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violated: f3-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 93 is invalid: Precondition violated: f3-2f is not clear.
+Expanding state 75
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 94
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 94
+successfully verified the action of new state 94 with the path: The last action `move_two(straight1, f1-2f, f2-3f, f3-3f)` is valid as all preconditions are satisfied in the parent state, and the effects are correctly updated in the current state. The natural language description, diagram encoding, and visualization of the current state are accurate and consistent with the sequence of actions taken from the initial state.
+attempt number 2 for getting child states (temp = 0.25)
+new action not unique
+attempt number 3 for getting child states (temp = 0.5)
+new action not unique
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 95
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition violation: f2-2f is not clear.
+Reached maximum attempts without a fully valid diagram.
+Child state 95 is invalid: Precondition violation: f2-2f is not clear.
+Number of valid nodes at depth 9 (4) ≤ beam width (4), skipping ranking/pruning.
+Expanding nodes at depth 9
+Expanding state 84
+attempt number 1 for getting child states (temp = 0.0)
+created the 1th child state (temp = 0.0)
+Getting diagram of state 96
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: f2-2f is not clear, violating preconditions.
+Reached maximum attempts without a fully valid diagram.
+Child state 96 is invalid: f2-2f is not clear, violating preconditions.
+attempt number 2 for getting child states (temp = 0.25)
+created the 1th child state (temp = 0.25)
+Getting diagram of state 97
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Successfully generated & tested diagram for state 97
+successfully verified the action of new state 97 with the path: The last action `move_square(square0, f1-1f, f1-2f)` is valid because all preconditions are satisfied, and the effects are correctly applied in the current state. The natural language description, diagram encoding, and visualization of the current state are accurate and consistent with the sequence of actions taken.
+attempt number 3 for getting child states (temp = 0.5)
+created the 2th child state (temp = 0.5)
+Getting diagram of state 98
+[Attempt 1] Generating diagram encoding
+Encoding invalid: The position f2-1f is occupied by both "straight2" and "square0" in the child state, causing an overlap.
+[Attempt 2] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 3] Generating diagram code
+Diagram test failed: The action attempts to move square0 to an occupied position, violating preconditions and goal constraints.
+Reached maximum attempts without a fully valid diagram.
+Child state 98 is invalid: The action attempts to move square0 to an occupied position, violating preconditions and goal constraints.
+attempt number 4 for getting child states (temp = 0.75)
+created the 2th child state (temp = 0.75)
+Getting diagram of state 99
+[Attempt 1] Generating diagram encoding
+Diagram encoding is valid.
+[Attempt 2] Generating diagram code
+Diagram test failed: Precondition of adjacency and clearance of f2-2f is violated.
+Reached maximum attempts without a fully valid diagram.
+Child state 99 is invalid: Precondition of adjacency and clearance of f2-2f is violated.
+Found goal!!
+['move_l_down(rightl0, f2-0f, f3-0f, f3-1f, f4-0f, f4-1f)', 'move_two(straight0, f0-0f, f1-0f, f2-0f)', 'move_two(straight2, f1-1f, f2-1f, f3-1f)', 'move_square(square0, f0-1f, f1-1f)', 'move_two(straight1, f0-2f, f1-2f, f2-3f)', 'move_two(straight1, f1-2f, f2-3f, f3-2f)', 'move_square(square1, f2-2f, f3-3f)', 'move_square(square0, f1-1f, f2-2f)', 'move_l_down(rightl0, f3-0f, f4-0f, f4-1f, f5-0f, f5-1f)']
+Goal state and path diagrams recorded in <PATH_REMOVED>
+(move_l_down f2-0f f3-0f f3-1f f4-0f f4-1f rightl0)
+(move_two f0-0f f1-0f f2-0f straight0)
+(move_two f1-1f f2-1f f3-1f straight2)
+(move_square f0-1f f1-1f square0)
+(move_two f0-2f f1-2f f2-3f straight1)
+(move_two f1-2f f2-3f f3-2f straight1)
+(move_square f2-2f f3-3f square1)
+(move_square f1-1f f2-2f square0)
+(move_l_down f3-0f f4-0f f4-1f f5-0f f5-1f rightl0)
+Goal state found.

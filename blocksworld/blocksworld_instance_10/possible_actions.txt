@@ -1,0 +1,1 @@
+[  pick-up(?object)  put-down(?object)  stack(?object, ?under_object)  unstack(?object, ?under_object)]

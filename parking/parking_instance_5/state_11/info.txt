@@ -1,0 +1,8 @@
+Parent State ID: 1
+State Depth: 2
+Action Taken: (move-car-to-curb car1 car2 curb4)
+Action Reasoning: Currently, curb_1 needs to have car_1 parked there. car_1 is clear, double parked behind car_2 on curb_1. Curb_4 is empty at car_0 or car_5's spot. Move car_1 from behind car_1 in curb_1 to empty curb_4 using allowed actions.
+State Description: Curb_0 has car_4 on it. Car_4 is clear. Curb_1 has car_2 on it and is clear. Curb_2 has car_3 on it and is clear. Curb_3 has car_5 on it and is clear. Curb_4 has car_0 on it  with car_1at it (no double park). Car_0 remains clear and Car_1 remains clear.
+Action Path: ['(move-car-to-curb car0 car4 curb4)', '(move-car-to-curb car1 car2 curb4)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: curb4 is not clear, and car1 should not be moved there according to the goal state.

@@ -1,0 +1,7 @@
+Current State ID: 89
+Current State Description: Robot1, located on tile_1-4, changes its paint gun color from black to white. The robot is now holding white paint.
+
+Child State ID: 98
+Action Taken: paint-up(robot1, tile_0-4, tile_1-4, white)
+State Description: Robot1, standing on tile_1-4, paints the tile above it, tile_0-4, with white paint. Tile_0-4 is now painted white.
+

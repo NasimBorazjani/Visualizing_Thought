@@ -1,0 +1,7 @@
+Current State ID: 34
+Current State Description: - fast0: Fast elevator at floor 0 (n0), 0/2 passengers.- fast1: Fast elevator at floor 4 (n4), 1/2 passengers, carrying p2.- slow0-0: Slow elevator at floor 1 (n1), 0/1 passengers.- slow1-0: Slow elevator at floor 3 (n3), 0/1 passengers.- p0: On floor 1 (n1).- p1: On floor 1 (n1).- p2: On fast1, boarded.- p3: On floor 4 (n4).- p4: On floor 1 (n1).- p5: On floor 2 (n2), clear.
+
+Child State ID: 50
+Action Taken: move-down-fast(fast1, n4, n2)
+State Description: - fast0: Fast elevator at floor 0 (n0), 0/2 passengers.- fast1: Fast elevator at floor 2 (n2), 1/2 passengers, carrying p2.- slow0-0: Slow elevator at floor 1 (n1), 0/1 passengers.- slow1-0: Slow elevator at floor 3 (n3), 0/1 passengers.- p0: On floor 1 (n1).- p1: On floor 1 (n1).- p2: On fast1, boarded.- p3: On floor 4 (n4).- p4: On floor 1 (n1).- p5: On floor 2 (n2), clear.
+

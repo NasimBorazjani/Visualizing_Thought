@@ -1,0 +1,7 @@
+Current State ID: 164
+Current State Description: - fast0: At floor 5 (n5), 0/2 passengers, empty.- fast1: At floor 0 (n0), 0/2 passengers, empty.- slow0-0: At floor 2 (n2), 0/1 passengers, empty.- p0: On floor 2 (n2).- p1: On floor 1 (n1).- p2: On floor 5 (n5).- p3: On floor 4 (n4).- p4: On floor 4 (n4), at their destination.- p5: On floor 0 (n0).- p6: On floor 2 (n2).
+
+Child State ID: 174
+Action Taken: (move-down-fast fast0 n5 n4)
+State Description: - fast0: At floor 4 (n4), 0/2 passengers, empty.- fast1: At floor 0 (n0), 0/2 passengers, empty.- slow0-0: At floor 2 (n2), 0/1 passengers, empty.- p0: On floor 2 (n2).- p1: On floor 1 (n1).- p2: On floor 5 (n5).- p3: On floor 4 (n4).- p4: On floor 4 (n4), at their destination.- p5: On floor 0 (n0).- p6: On floor 2 (n2).
+

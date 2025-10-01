@@ -1,0 +1,11 @@
+Current State ID: 34
+Current State Description: - Elevator fast0 is now on floor 1 (n1), with 1 passenger (p1) and a maximum capacity of 2.- Elevator fast1 remains on floor 3 (n3), empty with a maximum capacity of 2.- Elevator slow0-0 stays on floor 0 (n0), empty with a maximum capacity of 1.- Elevator slow1-0 stays on floor 3 (n3), empty with a maximum capacity of 1.- Passenger p0 is still on floor 0 (n0).- Passenger p1 is onboard fast0.- Passenger p2 is on floor 4 (n4).- Passenger p3 remains on floor 4 (n4).- Passenger p4 is on floor 1 (n1).- Passenger p5 is still on floor 3 (n3).
+
+Child State ID: 48
+Action Taken: move-up-fast(fast0, n1, n3)
+State Description: - Elevator fast0 is now on floor 3 (n3), with 1 passenger (p1) onboard and a maximum capacity of 2.- Elevator fast1 remains on floor 3 (n3), empty with a maximum capacity of 2.- Elevator slow0-0 stays on floor 0 (n0), empty with a maximum capacity of 1.- Elevator slow1-0 stays on floor 3 (n3), empty with a maximum capacity of 1.- Passenger p0 is still on floor 0 (n0).- Passenger p1 is onboard fast0 at floor 3 (n3).- Passenger p2 is on floor 4 (n4).- Passenger p3 remains on floor 4 (n4).- Passenger p4 is on floor 1 (n1).- Passenger p5 is still on floor 3 (n3).
+
+Child State ID: 49
+Action Taken: move-up-fast(fast1, n3, n4)
+State Description: - Elevator fast0 is on floor 1 (n1) with passenger p1 and a maximum capacity of 2.- Elevator fast1 has moved to floor 4 (n4), empty and with a capacity of 2.- Elevator slow0-0 remains on floor 0 (n0), empty and with a capacity of 1.- Elevator slow1-0 remains on floor 3 (n3), empty and with a capacity of 1.- Passenger p0 is on floor 0 (n0).- Passenger p1 is onboard fast0.- Passengers p2 and p3 are still on floor 4 (n4).- Passenger p4 is on floor 1 (n1).- Passenger p5 is on floor 3 (n3).
+

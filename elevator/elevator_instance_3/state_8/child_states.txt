@@ -1,0 +1,11 @@
+Current State ID: 8
+Current State Description: - Fast0 is at floor 0 with 0 passengers (max capacity 2).- Fast1 is at floor 2 with 1 passenger (p5) (max capacity 2).- Slow0-0 is at floor 1 with 0 passengers (max capacity 1).- Slow1-0 is at floor 3 with 0 passengers (max capacity 1).- Passenger p0 is on floor 1.- Passenger p1 is on floor 1.- Passenger p2 is on floor 4.- Passenger p3 is on floor 4.- Passenger p4 is on floor 1.- Passenger p5 is aboard fast1.- Travel cost is 4 units.
+
+Child State ID: 13
+Action Taken: leave(p5, fast1, n2, 1, 0)
+State Description: - Fast0 is at floor 0 with 0 passengers (max capacity 2).- Fast1 is at floor 2 with 0 passengers (max capacity 2).- Slow0-0 is at floor 1 with 0 passengers (max capacity 1).- Slow1-0 is at floor 3 with 0 passengers (max capacity 1).- Passenger p0 is on floor 1.- Passenger p1 is on floor 1.- Passenger p2 is on floor 4.- Passenger p3 is on floor 4.- Passenger p4 is on floor 1.- Passenger p5 is on floor 2.- Travel cost is 4 units.
+
+Child State ID: 14
+Action Taken: board(p0, slow0-0, n1, 0, 1)
+State Description: - Fast0 is at floor n0 with 0 passengers (max capacity 2).- Fast1 is at floor n2 with passenger p5 (max capacity 2).- Slow0-0 is at floor n1 with passenger p0 (max capacity 1).- Slow1-0 is at floor n3 with 0 passengers (max capacity 1).- Passenger p0 is aboard slow0-0.- Passenger p1 is on floor n1.- Passenger p2 is on floor n4.- Passenger p3 is on floor n4.- Passenger p4 is on floor n1.- Passenger p5 is aboard fast1.- Travel cost is 4 units.
+

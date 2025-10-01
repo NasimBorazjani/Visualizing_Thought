@@ -1,0 +1,3 @@
+Current State ID: 161
+Current State Description: - fast0: Fast elevator at floor 3 (n3), 0/2 passengers, empty.- fast1: Fast elevator at floor 0 (n0), 0/2 passengers, empty.- slow0-0: Slow elevator now at floor 1 (n1), 1/1 passengers, not empty, carrying p4.- slow1-0: Slow elevator at floor 3 (n3), 0/1 passengers, empty.- p0: On floor 1 (n1).- p1: On floor 3 (n3).- p2: On floor 2 (n2).- p3: On floor 0 (n0).- p4: Boarded on slow0-0 at floor 1 (n1).- p5: On floor 2 (n2).
+

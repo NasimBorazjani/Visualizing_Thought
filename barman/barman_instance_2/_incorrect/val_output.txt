@@ -1,0 +1,175 @@
+Type-checking grasp
+...action passes type checking.
+Type-checking leave
+...action passes type checking.
+Type-checking fill-shot
+...action passes type checking.
+Type-checking refill-shot
+...action passes type checking.
+Type-checking empty-shot
+...action passes type checking.
+Type-checking clean-shot
+...action passes type checking.
+Type-checking pour-shot-to-clean-shaker
+...action passes type checking.
+Type-checking pour-shot-to-used-shaker
+...action passes type checking.
+Type-checking empty-shaker
+...action passes type checking.
+Type-checking clean-shaker
+...action passes type checking.
+Type-checking shake
+...action passes type checking.
+Type-checking pour-shaker-to-shot
+...action passes type checking.
+Checking plan: <PATH_REMOVED>
+Plan to validate:
+
+Plan size: 22
+1:
+(grasp right shot3)
+ 
+2:
+(fill-shot shot3 ingredient2 right left dispenser2)
+ 
+3:
+(pour-shot-to-clean-shaker shot3 ingredient2 shaker1 right l0 l1)
+ 
+4:
+(clean-shot shot3 ingredient2 right left)
+ 
+5:
+(fill-shot shot3 ingredient1 right left dispenser1)
+ 
+6:
+(pour-shot-to-used-shaker shot3 ingredient1 shaker1 right l1 l2)
+ 
+7:
+(leave right shot3)
+ 
+8:
+(grasp right shaker1)
+ 
+9:
+(shake cocktail2 ingredient2 ingredient1 shaker1 right left)
+ 
+10:
+(pour-shaker-to-shot cocktail2 shot1 right shaker1 l2 l1)
+ 
+11:
+(clean-shaker right left shaker1)
+ 
+12:
+(grasp right shot3)
+ 
+13:
+(clean-shot shot3 ingredient1 right left)
+ 
+14:
+(fill-shot shot3 ingredient2 right left dispenser2)
+ 
+15:
+(pour-shot-to-clean-shaker shot3 ingredient2 shaker1 right l0 l1)
+ 
+16:
+(clean-shot shot3 ingredient2 right left)
+ 
+17:
+(fill-shot shot3 ingredient1 right left dispenser1)
+ 
+18:
+(pour-shot-to-used-shaker shot3 ingredient1 shaker1 right l1 l2)
+ 
+19:
+(leave right shot3)
+ 
+20:
+(grasp right shaker1)
+ 
+21:
+(shake cocktail1 ingredient2 ingredient1 shaker1 right left)
+ 
+22:
+(pour-shaker-to-shot cocktail1 shot2 right shaker1 l2 l1)
+ 
+
+Plan Validation details
+-----------------------
+
+Checking next happening (time 1)
+Deleting (ontable shot3)
+Deleting (handempty right)
+Adding (holding right shot3)
+
+Checking next happening (time 2)
+Deleting (empty shot3)
+Deleting (clean shot3)
+Adding (contains shot3 ingredient2)
+Adding (used shot3 ingredient2)
+
+Checking next happening (time 3)
+Deleting (contains shot3 ingredient2)
+Deleting (empty shaker1)
+Deleting (clean shaker1)
+Deleting (shaker-level shaker1 l0)
+Adding (empty shot3)
+Adding (contains shaker1 ingredient2)
+Adding (unshaked shaker1)
+Adding (shaker-level shaker1 l1)
+
+Checking next happening (time 4)
+Deleting (used shot3 ingredient2)
+Adding (clean shot3)
+
+Checking next happening (time 5)
+Deleting (empty shot3)
+Deleting (clean shot3)
+Adding (contains shot3 ingredient1)
+Adding (used shot3 ingredient1)
+
+Checking next happening (time 6)
+Deleting (contains shot3 ingredient1)
+Deleting (shaker-level shaker1 l1)
+Adding (contains shaker1 ingredient1)
+Adding (empty shot3)
+Adding (shaker-level shaker1 l2)
+
+Checking next happening (time 7)
+Deleting (holding right shot3)
+Adding (handempty right)
+Adding (ontable shot3)
+
+Checking next happening (time 8)
+Deleting (ontable shaker1)
+Deleting (handempty right)
+Adding (holding right shaker1)
+
+Checking next happening (time 9)
+Deleting (unshaked shaker1)
+Deleting (contains shaker1 ingredient2)
+Deleting (contains shaker1 ingredient1)
+Adding (shaked shaker1)
+Adding (contains shaker1 cocktail2)
+
+Checking next happening (time 10)
+Deleting (clean shot1)
+Deleting (empty shot1)
+Deleting (shaker-level shaker1 l2)
+Adding (contains shot1 cocktail2)
+Adding (shaker-level shaker1 l1)
+
+Checking next happening (time 11)
+Plan failed because of unsatisfied precondition in:
+(clean-shaker right left shaker1)
+
+Plan failed to execute
+
+Plan Repair Advice:
+
+(clean-shaker right left shaker1) has an unsatisfied precondition at time 11
+(Set (empty shaker1) to true)
+
+
+Failed plans:
+ <PATH_REMOVED> 
+

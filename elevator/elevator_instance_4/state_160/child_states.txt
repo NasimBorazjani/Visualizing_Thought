@@ -1,0 +1,11 @@
+Current State ID: 160
+Current State Description: - fast0: Fast elevator at floor 1 (n1), 0/2 passengers, empty.- fast1: Fast elevator at floor 0 (n0), 0/2 passengers, empty.- slow0-0: Slow elevator at floor 1 (n1), 0/1 passengers, empty.- slow1-0: Slow elevator at floor 3 (n3), 0/1 passengers, empty.- p0: On floor 1 (n1).- p1: On floor 3 (n3).- p2: On floor 2 (n2).- p3: On floor 0 (n0).- p4: On floor 1 (n1).- p5: On floor 2 (n2).
+
+Child State ID: 171
+Action Taken: move-up-fast(fast1, n0, n1)
+State Description: - fast0: Fast elevator at floor 1 (n1), 0/2 passengers, empty.- fast1: Fast elevator at floor 1 (n1), 0/2 passengers, empty.- slow0-0: Slow elevator at floor 1 (n1), 0/1 passengers, empty.- slow1-0: Slow elevator at floor 3 (n3), 0/1 passengers, empty.- p0: On floor 1 (n1).- p1: On floor 3 (n3).- p2: On floor 2 (n2).- p3: On floor 0 (n0).- p4: On floor 1 (n1).- p5: On floor 2 (n2).
+
+Child State ID: 173
+Action Taken: board(p4, fast0, n1, 0, 1)
+State Description: - fast0: Fast elevator at floor 1 (n1), 1/2 passengers, contains passenger p4.- fast1: Fast elevator at floor 0 (n0), 0/2 passengers, empty.- slow0-0: Slow elevator at floor 1 (n1), 0/1 passengers, empty.- slow1-0: Slow elevator at floor 3 (n3), 0/1 passengers, empty.- p0: On floor 1 (n1), not boarded.- p1: On floor 3 (n3), not boarded.- p2: On floor 2 (n2), not boarded.- p3: On floor 0 (n0), not boarded.- p4: On board fast0 at floor 1 (n1).- p5: On floor 2 (n2), not boarded.
+

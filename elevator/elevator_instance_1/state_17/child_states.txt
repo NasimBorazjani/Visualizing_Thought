@@ -1,0 +1,11 @@
+Current State ID: 17
+Current State Description: - **fast0**: At floor 0 (n0), 0/2 passengers, ready to pick up passengers on lower floors.- **fast1**: At floor 5 (n5), 2/2 passengers (p2 and p5 on board), full and ready to descend.- **slow0-0**: At floor 2 (n2), 0/1 passengers, available for nearby pickups.- **p0**: On floor 4 (n4), waiting for transport down to floor 2.- **p1**: On floor 1 (n1), waiting for transport to floor 1, which they are already on.- **p2**: On board fast1 at floor 5, targeted for floor 5, already at the target.- **p3**: On floor 4 (n4), needs transport to floor 5.- **p4**: On floor 2 (n2), waiting to go to floor 4.- **p5**: On board fast1 at floor 5, ready to descend to floor 0.- **p6**: On floor 2 (n2), waiting for transport to its target floor 2, already at the target.
+
+Child State ID: 27
+Action Taken: (move-down-fast fast1 n5 n0)
+State Description: - **fast0**: At floor 0 (n0), 0/2 passengers, available for pickups.- **fast1**: At floor 0 (n0), 2/2 passengers (p2 and p5 on board), ready to offload p5.- **slow0-0**: At floor 2 (n2), 0/1 passengers, available for nearby pickups.- **p0**: On floor 4 (n4), waiting for transport down to floor 2.- **p1**: On floor 1 (n1), waiting for transport to floor 1, which they are already on.- **p2**: On board fast1 at floor 0, targeted for floor 5.- **p3**: On floor 4 (n4), needs transport to floor 5.- **p4**: On floor 2 (n2), waiting to go to floor 4.- **p5**: On board fast1 at floor 0, ready to disembark.- **p6**: On floor 2 (n2), waiting for transport to its target floor 2, already at the target.
+
+Child State ID: 28
+Action Taken: (move-up-fast fast0 n0 n4)
+State Description: - **fast0**: At floor 4 (n4), 0/2 passengers, ready to board waiting passengers p0 and p3.- **fast1**: At floor 5 (n5), 2/2 passengers (p2 and p5 on board), ready to descend.- **slow0-0**: At floor 2 (n2), 0/1 passengers, available for nearby pickups.- **p0**: On floor 4 (n4), waiting for transport.- **p1**: On floor 1 (n1), at destination.- **p2**: On board fast1 at floor 5, at destination.- **p3**: On floor 4 (n4), waiting for transport.- **p4**: On floor 2 (n2), waiting for transport.- **p5**: On board fast1 at floor 5, waiting to descend to floor 0.- **p6**: On floor 2 (n2), at destination.
+

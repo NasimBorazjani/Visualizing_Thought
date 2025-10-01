@@ -1,0 +1,7 @@
+Current State ID: 110
+Current State Description: - Shot1: Contains cocktail1, on the table, not clean, not empty.- Shot2: Clean, empty, on the table.- Shot3: Empty, on the table, clean.- Shaker1: Contains ingredient1 and ingredient2, on the table, not clean, not empty, at fill level l2.- Dispenser1: Contains ingredient1 (red).- Dispenser2: Contains ingredient2 (blue).- Left hand: Empty.- Right hand: Empty.- Cocktail1: Defined by mixing ingredient2 and ingredient1, now in shot1.- Cocktail2: Defined by mixing ingredient1 and ingredient2, ingredients in shaker1.
+
+Child State ID: 118
+Action Taken: grasp(left, shaker1)
+State Description: - Shot1: Contains cocktail1, on the table, not clean, not empty.- Shot2: Clean, empty, on the table.- Shot3: Empty, on the table, clean.- Shaker1: Contains ingredient1 and ingredient2, held by left hand, not clean, not empty, at fill level l2.- Dispenser1: Contains ingredient1 (red).- Dispenser2: Contains ingredient2 (blue).- Left hand: Holding shaker1.- Right hand: Empty.- Cocktail1: Defined by mixing ingredient2 and ingredient1, now in shot1.- Cocktail2: Defined by mixing ingredient1 and ingredient2, ingredients in shaker1.
+

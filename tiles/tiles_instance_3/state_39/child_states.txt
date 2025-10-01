@@ -1,0 +1,11 @@
+Current State ID: 39
+Current State Description: Robot1, standing on tile_1-3, paints the tile directly above it, tile_0-3, with black paint. Tile_0-3 is now painted black and no longer clear.
+
+Child State ID: 45
+Action Taken: right(robot1, tile_1-3, tile_1-4)
+State Description: Robot1 moves from tile_1-3 to tile_1-4. Tile_1-3 becomes clear, and tile_1-4 is now occupied by Robot1, which is holding black paint.
+
+Child State ID: 46
+Action Taken: left(robot1, tile_1-3, tile_1-2)
+State Description: Robot1 moves from tile_1-3 to tile_1-2. Tile_1-3 becomes clear, and tile_1-2 is now occupied by Robot1, which is holding black paint.
+

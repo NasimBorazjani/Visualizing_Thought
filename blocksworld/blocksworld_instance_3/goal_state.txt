@@ -1,0 +1,1 @@
+Block c is on the table. Block a is on top of block c. Block d is on top of block a.

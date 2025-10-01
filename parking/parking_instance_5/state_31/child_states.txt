@@ -1,0 +1,3 @@
+Current State ID: 31
+Current State Description: Curb_0 has car_4, clear. Curb_1 has car_2 with car_1 double parked behind it. Car_2 is blocked. Car_1 is clear. Curb_2 has car_3, clear. Curb_3 has car_5, clear. Curb_4 has car_0, clear.
+

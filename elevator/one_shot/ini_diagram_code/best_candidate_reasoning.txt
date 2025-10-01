@@ -1,0 +1,18 @@
+In this diagram, we represent a multi-floor building with elevators and passengers. Each floor is depicted as a large, horizontally long rectangle, stacked vertically to represent the building's floors. The bottom-most rectangle represents the ground floor, and each subsequent rectangle above it represents a higher floor.
+
+Passengers are depicted as smaller rectangles positioned on the left side of each floor rectangle. This placement signifies their location on that particular floor. Each passenger is labeled with their identifier for clarity.
+
+Elevators are also represented as smaller rectangles, but they are positioned to the right side of each floor rectangle. The right side is divided into two columns: one for fast elevators and another for slow elevators. This division helps distinguish between the types of elevators present on each floor. Each elevator is labeled with its identifier, and its status (e.g., number of passengers on board) is displayed inside the rectangle.
+
+Colors are used to convey the status of the objects:
+- A specific color (e.g., light green) indicates that an elevator is empty or has space available.
+- Another color (e.g., light red) indicates that an elevator is at full capacity.
+- A neutral color (e.g., light blue) is used for passengers to indicate their presence on a floor.
+
+A legend is included to map these colors to their respective statuses. This legend is placed outside the main diagram to avoid overlapping with any objects, ensuring clarity and readability.
+
+The size of the objects is relative to their significance in the diagram. Floors are the largest to represent their foundational role in the building. Elevators and passengers are smaller to fit within the floor rectangles while maintaining visibility.
+
+Text labels are included inside each object to identify them clearly. For elevators, the label includes the elevator's identifier and its current status in terms of passenger count. For passengers, the label includes the passenger's identifier. High contrast between text and background colors ensures readability.
+
+Overall, the diagram provides a clear and concise visualization of the building's initial state, with all relevant information about floors, elevators, and passengers easily accessible.

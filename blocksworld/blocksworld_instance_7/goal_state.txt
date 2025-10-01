@@ -1,0 +1,1 @@
+The goal is to have block 'a' on top of block 'c'. There are no other constraints described.

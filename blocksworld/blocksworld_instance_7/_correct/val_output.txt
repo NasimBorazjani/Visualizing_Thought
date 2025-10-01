@@ -1,0 +1,93 @@
+Checking plan: <PATH_REMOVED>
+Plan to validate:
+
+Plan size: 8
+1:
+(unstack a d)
+ 
+2:
+(put-down a)
+ 
+3:
+(unstack d b)
+ 
+4:
+(put-down d)
+ 
+5:
+(unstack b c)
+ 
+6:
+(put-down b)
+ 
+7:
+(pick-up a)
+ 
+8:
+(stack a c)
+ 
+
+Plan Validation details
+-----------------------
+
+Checking next happening (time 1)
+Deleting (on a d)
+Deleting (clear a)
+Deleting (handempty)
+Adding (holding a)
+Adding (clear d)
+
+Checking next happening (time 2)
+Deleting (holding a)
+Adding (clear a)
+Adding (handempty)
+Adding (ontable a)
+
+Checking next happening (time 3)
+Deleting (on d b)
+Deleting (clear d)
+Deleting (handempty)
+Adding (holding d)
+Adding (clear b)
+
+Checking next happening (time 4)
+Deleting (holding d)
+Adding (clear d)
+Adding (handempty)
+Adding (ontable d)
+
+Checking next happening (time 5)
+Deleting (on b c)
+Deleting (clear b)
+Deleting (handempty)
+Adding (holding b)
+Adding (clear c)
+
+Checking next happening (time 6)
+Deleting (holding b)
+Adding (clear b)
+Adding (handempty)
+Adding (ontable b)
+
+Checking next happening (time 7)
+Deleting (clear a)
+Deleting (ontable a)
+Deleting (handempty)
+Adding (holding a)
+
+Checking next happening (time 8)
+Deleting (clear c)
+Deleting (holding a)
+Adding (handempty)
+Adding (clear a)
+Adding (on a c)
+Plan executed successfully - checking goal
+Plan valid
+Final value: 8 
+
+Successful plans:
+Value: 8
+ <PATH_REMOVED> 8 
+
+
+plan is valid!!

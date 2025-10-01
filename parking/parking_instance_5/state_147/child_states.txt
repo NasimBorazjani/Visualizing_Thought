@@ -1,0 +1,11 @@
+Current State ID: 147
+Current State Description: Curb_0: Contains car0, parked and clear.Curb_1: Contains car2, parked and clear.Curb_2: Contains car1, parked and clear.Curb_3: Contains car3, parked and clear.Curb_4: Contains car4, with car5 double-parked behind it. Car4 is blocked; car5 is clear.Car0: Parked and clear in curb0.Car1: Parked and clear in curb2.Car2: Parked and clear in curb1.Car3: Parked and clear in curb3.Car4: Parked and blocked in curb4 with car5 behind it.Car5: Double parked, clear, behind car4 in curb4.
+
+Child State ID: 150
+Action Taken: (move-car-to-car car5 car4 car0)
+State Description: Curb_0: Contains car0, parked and blocked, with car5 double-parked behind it. Car5 is clear.Curb_1: Contains car2, parked and clear.Curb_2: Contains car1, parked and clear.Curb_3: Contains car3, parked and clear.Curb_4: Contains car4, parked and clear.Car0: Parked and blocked in curb0 with car5 behind it.Car1: Parked and clear in curb2.Car2: Parked and clear in curb1.Car3: Parked and clear in curb3.Car4: Parked and clear in curb4.Car5: Double parked and clear behind car0 in curb0.
+
+Child State ID: 151
+Action Taken: (move-car-to-car car5 car4 car3)
+State Description: Curb_0: Contains car0, parked and clear; Curb_1: Contains car2, parked and clear; Curb_2: Contains car1, parked and clear; Curb_3: Contains car3, parked and blocked with car5 double-parked behind it; Curb_4: Contains car4, parked and clear. Car0: In curb0, clear. Car1: In curb2, clear. Car2: In curb1, clear. Car3: In curb3, blocked with car5 behind. Car4: In curb4, clear. Car5: Double parked and clear behind car3 in curb3.
+

@@ -1,0 +1,7 @@
+Current State ID: 5
+Current State Description: Fast elevator fast0 is at floor 1 with 1/2 passengers (p1 on board). Fast elevator fast1 is at floor 3 with 0/2 passengers. Slow elevator slow0-0 is at floor 1 with 0/1 passengers. Slow elevator slow1-0 is at floor 3 with 0/1 passengers. Passenger p0 and p4 are on floor 1. Passenger p5 is on floor 3. Passengers p2 and p3 are on floor 4.
+
+Child State ID: 17
+Action Taken: move-up-fast(fast0, n1, n3)
+State Description: Fast elevator fast0 is at floor 3 with 1/2 passengers (p1 on board). Fast elevator fast1 is at floor 3 with 0/2 passengers. Slow elevator slow0-0 is at floor 1 with 0/1 passengers. Slow elevator slow1-0 is at floor 3 with 0/1 passengers. Passenger p0 and p4 are on floor 1. Passenger p5 is on floor 3. Passengers p2 and p3 are on floor 4.
+

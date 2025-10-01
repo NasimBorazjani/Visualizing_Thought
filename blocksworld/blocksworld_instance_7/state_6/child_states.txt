@@ -1,0 +1,7 @@
+Current State ID: 6
+Current State Description: Block 'a' is on the table and clear. The hand is holding block 'd'. Block 'b' is clear and on block 'c'. Block 'c' is on the table, supporting block 'b'. The hand is not empty.
+
+Child State ID: 7
+Action Taken: put-down(block_d)
+State Description: Block 'a' is on the table and clear. Block 'b' is clear and on block 'c'. Block 'c' is on the table, supporting block 'b'. Block 'd' is now on the table and clear. The hand is empty.
+

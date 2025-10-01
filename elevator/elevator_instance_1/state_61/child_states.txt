@@ -1,0 +1,11 @@
+Current State ID: 61
+Current State Description: - **fast0**: At floor 4 (n4), 1/2 passengers, boarded p0.- **fast1**: At floor 0 (n0), 1/2 passengers, p2 remains on board.- **slow0-0**: At floor 2 (n2), 0/1 passengers, available for nearby pickups.- **p0**: On board fast0 at floor 4.- **p1**: On floor 1 (n1), at destination.- **p2**: On board fast1 at floor 0, at destination.- **p3**: On floor 4 (n4), waiting for transport.- **p4**: On floor 2 (n2), waiting for transport.- **p5**: On floor 0 (n0), at destination.- **p6**: On floor 2 (n2), at destination.
+
+Child State ID: 77
+Action Taken: (move-down-fast fast0 n4 n2)
+State Description: - **fast0**: At floor 2 (n2), 1/2 passengers, boarded p0.- **fast1**: At floor 0 (n0), 1/2 passengers, p2 remains on board.- **slow0-0**: At floor 2 (n2), 0/1 passengers, available for nearby pickups.- **p0**: On board fast0 at floor 2 (n2), ready to leave.- **p1**: On floor 1 (n1), at destination.- **p2**: On board fast1 at floor 0, at destination.- **p3**: On floor 4 (n4), waiting for transport.- **p4**: On floor 2 (n2), waiting for transport.- **p5**: On floor 0 (n0), at destination.- **p6**: On floor 2 (n2), at destination.
+
+Child State ID: 78
+Action Taken: (board p3 fast0 n4 1 2)
+State Description: - **fast0**: At floor 4 (n4), full with 2/2 passengers, boarding p0 and p3.- **fast1**: At floor 0 (n0), 1/2 passengers, boarding p2.- **slow0-0**: At floor 2 (n2), 0/1 passengers, available for nearby pickups.- **p0**: On board fast0 at floor 4.- **p1**: On floor 1 (n1), at destination.- **p2**: On board fast1 at floor 0, at destination.- **p3**: On board fast0 at floor 4.- **p4**: On floor 2 (n2), waiting for transport.- **p5**: On floor 0 (n0), at destination.- **p6**: On floor 2 (n2), at destination.
+

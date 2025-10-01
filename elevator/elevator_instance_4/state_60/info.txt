@@ -1,0 +1,8 @@
+Parent State ID: 50
+State Depth: 7
+Action Taken: move-down-fast(fast1, n2, n0)
+Action Reasoning: Move fast1 from floor 2 to floor 0 to unload p2 and board p3, as this minimizes cost by using the fast elevator for multiple passengers and prepares to address multiple goals.
+State Description: - fast0: Fast elevator at floor 0 (n0), 0/2 passengers.- fast1: Fast elevator at floor 0 (n0), 1/2 passengers, carrying p2.- slow0-0: Slow elevator at floor 1 (n1), 0/1 passengers.- slow1-0: Slow elevator at floor 3 (n3), 0/1 passengers.- p0: On floor 1 (n1).- p1: On floor 1 (n1).- p2: On fast1, boarded.- p3: On floor 4 (n4).- p4: On floor 1 (n1).- p5: On floor 2 (n2), clear.
+Action Path: ['board(p5, fast1, n3, 0, 1)', 'move-down-fast(fast1, n3, n2)', 'leave(p5, fast1, n2, 1, 0)', 'move-up-fast(fast1, n2, n4)', 'board(p2, fast1, n4, 0, 1)', 'move-down-fast(fast1, n4, n2)', 'move-down-fast(fast1, n2, n0)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: 

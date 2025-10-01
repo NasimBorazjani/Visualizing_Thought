@@ -1,0 +1,8 @@
+Parent State ID: 76
+State Depth: 6
+Action Taken: (move-curb-to-curb car0 curb4 curb0)
+Action Reasoning: To align closer to the goal state, move car0 from curb4 to curb0 so curb0 ends up with car0, and this frees curb4 for car4.
+State Description: Curb_0: Contains car0, clear.  Curb_1: Contains car2, clear.  Curb_2: Contains car1, clear.  Curb_3: Contains car3, clear.  Curb_4: Contains car5, clear, positioned for final goal.  Car0: Parked and clear in curb0.  Car1: Parked and clear in curb2.  Car2: Parked and clear in curb1.  Car3: Parked and clear in curb3.  Car4: Parked and clear in curb0 (As per goal).  Car5: Parked, clear, will soon join car0 in curb0.
+Action Path: ['(move-car-to-curb car0 car4 curb4)', '(move-curb-to-car car5 curb3 car4)', '(move-curb-to-curb car3 curb2 curb3)', '(move-car-to-car car5 car4 car0)', '(move-car-to-curb car1 car2 curb2)', '(move-curb-to-curb car0 curb4 curb0)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: Car0 is not clear, violating preconditions; curb0 is not empty.

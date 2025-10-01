@@ -1,0 +1,3 @@
+Current State ID: 27
+Current State Description: Curb_0: Contains car4, blocked.  Curb_1: Contains car2, clear.  Curb_2: Contains car3, clear.  Curb_3: Contains car5, with car0 double parked behind, car0 is clear.  Curb_4: Contains car1, clear.  Car4: Inside curb_0, blocked.  Car0: Behind car5 in curb_3, double parked, clear.  Car2: Inside curb_1, clear.  Car1: Inside curb_4, parked, clear.  Car3: Inside curb_2, clear.  Car5: Inside curb_3, blocked.
+

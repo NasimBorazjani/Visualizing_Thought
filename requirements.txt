@@ -1,0 +1,5 @@
+# Core dependencies
+numpy
+matplotlib
+Pillow
+openai>=1.0.0

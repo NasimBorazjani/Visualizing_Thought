@@ -1,0 +1,8 @@
+Parent State ID: 31
+State Depth: 4
+Action Taken: (move-curb-to-curb car4 curb0 curb4)
+Action Reasoning: We need curb4 to contain car4 and it is not currently blocking us. We should move car4 from curb0 to curb4 using move-curb-to-curb to get closer to the goal state.
+State Description: Curb_0 is empty.  Curb_1 has car_2, blocked by car_1 double parked behind it. Car_1 is clear.  Curb_2 has car_3, clear.  Curb_3 has car_5, clear.  Curb_4 has car_4, clear.  Car_0 remains parked clear inside curb4.  Car_5 is clear, parked clear inside curb3.  Car_2 is blocked inside curb1 by double-parked car_1.  Car_1 is clear, double parked behind car_2 in curb1.  Car_3 remains clear inside curb2.
+Action Path: ['(move-car-to-curb car0 car4 curb4)', '(move-curb-to-car car5 curb3 car4)', '(move-car-to-curb car5 car4 curb3)', '(move-curb-to-curb car4 curb0 curb4)']
+
+INACTIVE REASON: deactivated because diagram generation failed or invalid action chosen: 

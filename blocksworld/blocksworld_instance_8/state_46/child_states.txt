@@ -1,0 +1,7 @@
+Current State ID: 46
+Current State Description: Block A is on the table and clear. Block B is on block C and clear. Block C is on the table and not clear. Block D is on the table and clear. The hand is empty.
+
+Child State ID: 50
+Action Taken: unstack(block_b, block_c)
+State Description: Block A is on the table and clear. Block B is in the hand and not clear. Block C is on the table and clear. Block D is on the table and clear. The hand is holding block B.
+

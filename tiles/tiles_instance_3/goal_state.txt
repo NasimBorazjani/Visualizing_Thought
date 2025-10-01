@@ -1,0 +1,1 @@
+The goal state requires that the first row of tiles is painted in an alternating color pattern starting with black. Specifically, tile (0,0) should be painted black, tile (0,1) should be painted white, tile (0,2) should be painted black, tile (0,3) should be painted white, and tile (0,4) should be painted black.
